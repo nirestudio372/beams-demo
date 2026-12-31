@@ -6,22 +6,21 @@
 ======================================== */
 
 :root {
-    --primary: #397A68;
-    --primary-dark: #28594C;
-    --primary-light: #E4EDE6;
-    --brand: #5AB2AA;
+    --primary: #5AB2AA;
+    --primary-dark: #36736D;
+    --primary-light: #E8F3EF;
 
-    --background: #FAF8F3;
-    --beige: #F0EBE2;
+    --background: #F8F5EE;
+    --beige: #F0ECE3;
     --white: #FFFFFF;
 
-    --accent: #C9A47D;
-    --text: #343C36;
-    --text-light: #6D756E;
-    --border: #DCDDD5;
+    --accent: #9DAF72;
+    --text: #34453D;
+    --text-light: #68776D;
+    --border: #DCE3D9;
 
-    --radius: 16px;
-    --shadow: 0 4px 20px rgba(40, 60, 45, 0.06);
+    --radius: 20px;
+    --shadow: 0 5px 25px rgba(52, 69, 61, 0.05);
 
     --font-main: 'Noto Sans JP', sans-serif;
     --font-serif: 'Noto Serif JP', serif;
@@ -41,7 +40,7 @@ body {
     margin: 0;
     font-family: var(--font-main);
     font-size: 16px;
-    line-height: 1.9;
+    line-height: 2;
     letter-spacing: 0.04em;
     background-color: var(--background);
     -webkit-font-smoothing: antialiased;
@@ -65,109 +64,24 @@ li {
     list-style: none;
 }
 
-button,
 summary {
     cursor: pointer;
 }
 
 a:focus-visible,
 summary:focus-visible {
-    outline: 3px solid var(--accent);
+    outline: 3px solid var(--primary-dark);
     outline-offset: 4px;
 }
 
 .wrapper {
-    width: 88%;
+    width: 86%;
     max-width: 1200px;
     margin: 0 auto;
 }
 
 main {
     padding-top: 80px;
-}
-
-main section {
-    scroll-margin-top: 20px;
-}
-
-
-/* ========================================
-   共通見出し
-======================================== */
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 50px;
-}
-
-.english-title {
-    display: block;
-    color: var(--primary);
-    font-size: 14px;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    margin-bottom: 12px;
-}
-
-.section-heading h2 {
-    font-family: var(--font-serif);
-    font-size: 34px;
-    font-weight: 600;
-    line-height: 1.6;
-    letter-spacing: 0.1em;
-}
-
-.section-heading h2::after {
-    content: "";
-    display: block;
-    width: 45px;
-    height: 2px;
-    background-color: var(--accent);
-    margin: 22px auto;
-}
-
-.section-heading p {
-    color: var(--text-light);
-    font-size: 15px;
-    line-height: 2;
-}
-
-
-/* ========================================
-   共通ボタン
-======================================== */
-
-.btn,
-a.btn-flat {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 24px;
-
-    padding: 13px 30px;
-
-    background-color: var(--primary);
-    color: var(--white);
-
-    border: 1px solid var(--primary);
-    border-radius: 50px;
-
-    font-size: 14px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-
-    transition: 0.3s ease;
-}
-
-.btn:hover,
-a.btn-flat:hover {
-    background-color: var(--primary-dark);
-    border-color: var(--primary-dark);
-    transform: translateY(-2px);
-}
-
-.btn i {
-    font-size: 11px;
 }
 
 
@@ -192,16 +106,14 @@ header {
 
     background-color: var(--primary);
     color: var(--white);
-
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 
 .logo {
     display: flex;
     align-items: center;
     gap: 12px;
-    color: var(--white);
     flex-shrink: 0;
+    color: var(--white);
 }
 
 .logo img {
@@ -209,6 +121,7 @@ header {
     height: 48px;
     object-fit: contain;
     border-radius: 50%;
+    background-color: var(--white);
 }
 
 .logo-text {
@@ -217,13 +130,14 @@ header {
 
 .logo-text p {
     font-size: 12px;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.05em;
 }
 
 .logo-text span {
     display: block;
+    font-family: var(--font-serif);
     font-size: 25px;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: 0.1em;
 }
 
@@ -243,20 +157,21 @@ header {
 
 .pc li a {
     position: relative;
+    color: #173D39;
     font-size: 14px;
-    font-weight: 500;
+    font-weight: 600;
     white-space: nowrap;
 }
 
 .pc li a::after {
     content: "";
     position: absolute;
-    bottom: -6px;
     left: 0;
+    bottom: -6px;
     width: 0;
     height: 1px;
-    background-color: var(--white);
-    transition: 0.3s;
+    background-color: var(--primary-dark);
+    transition: 0.3s ease;
 }
 
 .pc li a:hover::after {
@@ -268,18 +183,23 @@ header {
     align-items: center;
     gap: 10px;
 
-    padding: 10px 22px;
+    padding: 10px 24px;
+
+    background-color: var(--white);
+    color: var(--primary-dark);
 
     border: 1px solid var(--white);
     border-radius: 50px;
 
     font-size: 13px;
+    font-weight: 600;
     white-space: nowrap;
 }
 
 .contact a:hover {
-    background-color: var(--white);
-    color: var(--primary);
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--white);
 }
 
 .toggle-btn,
@@ -295,80 +215,159 @@ header {
 .mv {
     position: relative;
     width: 100%;
-    height: 580px;
     overflow: hidden;
-    background-color: var(--beige);
+    background-color: var(--background);
 }
 
 .mv-pc {
+    display: block;
     width: 100%;
-    height: 100%;
 }
 
-.mv-pc img,
-.mv-sp img {
+.mv-pc img {
+    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
+    height: auto;
+    object-fit: contain;
 }
 
 .mv-sp {
     display: none;
 }
 
-/* 文字を読みやすくするための白いレイヤー */
-
-.mv::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(250, 248, 243, 0.35);
-    pointer-events: none;
-}
+/* 画像の下部に文章を配置 */
 
 .mv-title {
     position: absolute;
-    top: 50%;
+    top: 63%;
     left: 50%;
-    z-index: 1;
+    z-index: 2;
 
-    width: 90%;
-    max-width: 900px;
+    width: 94%;
+    max-width: 1200px;
 
-    transform: translate(-50%, -50%);
+    transform: translateX(-50%);
     text-align: center;
+
+    margin: 0;
+    padding: 0;
 }
 
 .mv-subtitle {
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.3em;
+    font-family: Georgia, serif;
     color: var(--primary-dark);
-    margin-bottom: 25px;
+
+    font-size: clamp(10px, 0.9vw, 17px);
+    font-weight: 500;
+    letter-spacing: 0.25em;
+
+    margin-bottom: 0.8vw;
 }
 
 .mv-title h1 {
     font-family: var(--font-serif);
-    font-size: clamp(36px, 4.5vw, 64px);
-    font-weight: 600;
-    line-height: 1.65;
-    letter-spacing: 0.12em;
+    font-size: clamp(24px, 2.7vw, 52px);
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.1em;
+    color: var(--text);
 }
 
-.mv-line {
-    width: 140px;
-    height: 3px;
-    margin: 28px auto;
-    background-color: var(--primary);
-    border-radius: 10px;
+/* PCではキャッチコピーを1行にする */
+
+.mv-title h1 br {
+    display: none;
 }
+
 
 .mv-description {
-    font-size: 18px;
+    font-family: var(--font-serif);
+    font-size: clamp(13px, 1.15vw, 22px);
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0.1em;
+}
+
+
+/* ========================================
+   共通見出し
+======================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.english-title {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-family: var(--font-serif);
+    font-size: 34px;
     font-weight: 500;
-    line-height: 2.1;
+    letter-spacing: 0.12em;
+    line-height: 1.6;
+}
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 2px;
+    background-color: var(--accent);
+    margin: 22px auto;
+    border-radius: 50%;
+}
+
+.section-heading p {
+    font-size: 15px;
+    color: var(--text-light);
+    line-height: 2;
+}
+
+
+/* ========================================
+   共通ボタン
+======================================== */
+
+.btn,
+a.btn-flat {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    padding: 13px 30px;
+
+    color: #173D39;
+    background-color: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 600;
     letter-spacing: 0.08em;
+
+    transition: 0.3s ease;
+}
+
+.btn:hover,
+a.btn-flat:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.btn i {
+    font-size: 11px;
 }
 
 
@@ -378,40 +377,58 @@ header {
 
 .strength {
     padding: 90px 0;
+    background-color: var(--background);
 }
 
 .strength-container {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
     align-items: start;
 }
 
 .strength-item {
     position: relative;
-    text-align: center;
-    padding: 15px 35px 25px;
-}
 
-.strength-item + .strength-item {
-    border-left: 1px solid var(--border);
+    padding: 35px 28px;
+
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 30px 30px 20px 20px;
+
+    text-align: center;
 }
 
 .strength-icon {
-    color: var(--primary);
-    font-size: 42px;
-    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 80px;
+    height: 80px;
+
+    margin: 0 auto 15px;
+
+    background-color: var(--primary-light);
+    color: var(--primary-dark);
+
+    border-radius: 48% 52% 45% 55%;
+
+    font-size: 32px;
 }
 
 .strength-number {
     display: block;
-    font-family: var(--font-serif);
+    font-family: Georgia, serif;
     font-size: 15px;
+    color: #657840;
     letter-spacing: 0.15em;
-    color: var(--accent);
     margin-bottom: 12px;
 }
 
 .strength-item h3 {
+    font-family: var(--font-serif);
+    color: var(--primary-dark);
     font-size: 21px;
     font-weight: 600;
     line-height: 1.7;
@@ -420,37 +437,50 @@ header {
 
 .strength-item > p {
     color: var(--text-light);
-    font-size: 14px;
+    font-size: 15px;
     line-height: 2;
 }
 
 .strength-item details {
-    margin-top: 20px;
+    margin-top: 25px;
     text-align: left;
 }
 
 .strength-item summary {
-    text-align: center;
-    font-size: 13px;
-    color: var(--primary-dark);
-    border-bottom: 1px solid var(--border);
     padding: 10px;
+
+    border-bottom: 1px solid var(--border);
+
+    color: var(--primary-dark);
+    font-size: 14px;
+    text-align: center;
+}
+
+.strength-item summary:hover {
+    background-color: var(--primary-light);
 }
 
 .strength-item details ul,
 .strength-item details p {
     padding-top: 15px;
     font-size: 14px;
-    line-height: 1.9;
+    line-height: 2;
 }
 
 .strength-item details li {
-    padding: 5px 0;
+    position: relative;
+    padding: 5px 0 5px 15px;
 }
 
 .strength-item details li::before {
-    content: "・";
-    color: var(--primary);
+    content: "";
+    position: absolute;
+    top: 16px;
+    left: 0;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--primary);
 }
 
 
@@ -459,26 +489,27 @@ header {
 ======================================== */
 
 .topic {
-    padding: 0 0 70px;
+    padding: 0 0 80px;
 }
 
 .topic-container {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     align-items: center;
+    gap: 45px;
 
-    padding: 40px 50px;
-    gap: 40px;
+    padding: 50px 60px;
 
     background-color: var(--primary-light);
-    border-radius: 24px;
+    border: 1px solid var(--border);
+    border-radius: 40px 20px 40px 20px;
 }
 
 .topic-text h2 {
     font-family: var(--font-serif);
     color: var(--primary-dark);
-    font-size: 29px;
-    font-weight: 600;
+    font-size: 30px;
+    font-weight: 500;
     line-height: 1.7;
     margin-bottom: 15px;
 }
@@ -492,31 +523,35 @@ header {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
+    gap: 12px;
+
+    min-width: 0;
 
     padding-left: 35px;
-    border-left: 1px solid #B8C8BE;
+    border-left: 1px solid #B9CEC1;
 }
 
 .topic-contact a {
     display: flex;
     align-items: center;
     gap: 12px;
+    max-width: 100%;
 }
 
 .topic-contact a:hover {
-    opacity: 0.7;
+    color: var(--primary-dark);
+    text-decoration: underline;
 }
 
 .topic-contact i {
     width: 24px;
     text-align: center;
-    color: var(--primary);
+    color: var(--primary-dark);
     flex-shrink: 0;
 }
 
 .telephone {
-    font-size: clamp(22px, 2.5vw, 30px);
+    font-size: clamp(22px, 2.5vw, 32px);
     font-weight: 600;
     letter-spacing: 0.04em;
 }
@@ -537,9 +572,8 @@ header {
 }
 
 .business-hours {
-    font-size: 12px;
+    font-size: 13px;
     color: var(--text-light);
-    margin-top: 5px;
 }
 
 
@@ -554,7 +588,7 @@ header {
 .guide-container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px;
+    gap: 30px;
 }
 
 .guide-card {
@@ -562,15 +596,15 @@ header {
     grid-template-columns: 45% 55%;
 
     background-color: var(--white);
+    border: 1px solid var(--border);
     border-radius: var(--radius);
-    box-shadow: var(--shadow);
 
     overflow: hidden;
 }
 
 .guide-img {
+    min-height: 280px;
     overflow: hidden;
-    min-height: 260px;
 }
 
 .guide-img img {
@@ -590,23 +624,25 @@ header {
     align-items: flex-start;
     justify-content: center;
 
-    padding: 25px;
+    min-width: 0;
+    padding: 28px;
 }
 
 .guide-text .english-title {
-    font-size: 12px;
+    font-size: 13px;
     margin-bottom: 5px;
 }
 
 .guide-text h2 {
     font-family: var(--font-serif);
+    color: var(--primary-dark);
     font-size: 25px;
-    font-weight: 600;
+    font-weight: 500;
     margin-bottom: 12px;
 }
 
 .guide-text p {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.9;
     margin-bottom: 20px;
 }
@@ -623,20 +659,20 @@ header {
 ======================================== */
 
 #office {
-    padding: 90px 0;
+    padding: 100px 0;
     background-color: var(--white);
 }
 
 .office-container {
     display: flex;
     flex-direction: column;
-    gap: 65px;
+    gap: 80px;
 }
 
 .item {
     display: flex;
     align-items: center;
-    gap: 6%;
+    gap: 7%;
 }
 
 .item.reverse {
@@ -644,44 +680,65 @@ header {
 }
 
 .item-img {
+    position: relative;
     width: 50%;
-    overflow: hidden;
-    border-radius: var(--radius);
+    flex-shrink: 0;
+}
+
+.item-img::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 100%;
+    height: 100%;
+
+    background-color: var(--primary-light);
+    border-radius: 40px 15px 40px 15px;
 }
 
 .item-img img {
+    position: relative;
+    z-index: 1;
+
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
+
+    border-radius: 40px 15px 40px 15px;
+}
+
+.reverse .item-img::before {
+    left: -12px;
 }
 
 .item-text {
-    width: 44%;
+    width: 43%;
 }
 
 .item-number {
     display: block;
-    color: var(--accent);
-    font-family: var(--font-serif);
-    font-size: 16px;
+    font-family: Georgia, serif;
+    color: #657840;
+    font-size: 17px;
     letter-spacing: 0.15em;
     margin-bottom: 8px;
 }
 
 .item-title {
-    display: block;
     font-family: var(--font-serif);
+    color: var(--primary-dark);
     font-size: 28px;
-    font-weight: 600;
+    font-weight: 500;
     margin-bottom: 20px;
 }
 
 .item-title::after {
     content: "";
     display: block;
-    width: 35px;
+    width: 45px;
     height: 2px;
-    background-color: var(--primary);
+    background-color: var(--accent);
     margin-top: 15px;
 }
 
@@ -697,7 +754,7 @@ header {
 ======================================== */
 
 #works {
-    padding: 90px 0;
+    padding: 100px 0;
     background-color: var(--beige);
 }
 
@@ -710,9 +767,9 @@ header {
 
 .works-card {
     background-color: var(--white);
+    border: 1px solid var(--border);
     border-radius: var(--radius);
     overflow: hidden;
-    box-shadow: var(--shadow);
 }
 
 .works-img {
@@ -736,8 +793,9 @@ header {
 
 .works-text h3 {
     font-family: var(--font-serif);
+    color: var(--primary-dark);
     font-size: 24px;
-    font-weight: 600;
+    font-weight: 500;
     margin-bottom: 15px;
 }
 
@@ -753,7 +811,7 @@ header {
 }
 
 .works-text summary {
-    color: var(--primary);
+    color: var(--primary-dark);
     font-size: 14px;
     font-weight: 600;
 }
@@ -770,7 +828,8 @@ header {
 ======================================== */
 
 .covid {
-    padding: 70px 0;
+    padding: 80px 0;
+    background-color: var(--background);
 }
 
 .infection-container {
@@ -779,11 +838,11 @@ header {
     align-items: center;
     gap: 40px;
 
+    padding: 45px;
+
     background-color: var(--white);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-
-    padding: 40px;
 }
 
 .infection-title {
@@ -791,15 +850,15 @@ header {
 }
 
 .infection-title i {
-    font-size: 38px;
-    color: var(--primary);
+    font-size: 40px;
+    color: var(--primary-dark);
     margin-bottom: 15px;
 }
 
 .infection-title h2 {
     font-family: var(--font-serif);
     font-size: 23px;
-    font-weight: 600;
+    font-weight: 500;
     margin-bottom: 8px;
 }
 
@@ -809,7 +868,7 @@ header {
 }
 
 .covid-text {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 2;
 }
 
@@ -827,7 +886,7 @@ header {
 }
 
 .covid-text li i {
-    color: var(--primary);
+    color: var(--primary-dark);
 }
 
 
@@ -836,7 +895,7 @@ header {
 ======================================== */
 
 #recruit {
-    padding: 20px 0 90px;
+    padding: 0 0 100px;
 }
 
 .recruit-container {
@@ -844,7 +903,7 @@ header {
     grid-template-columns: 1fr 1fr;
 
     background-color: var(--primary-light);
-    border-radius: 24px;
+    border-radius: 40px 20px 40px 20px;
     overflow: hidden;
 }
 
@@ -867,7 +926,7 @@ header {
     font-family: var(--font-serif);
     color: var(--primary-dark);
     font-size: 34px;
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1.65;
     margin-bottom: 20px;
 }
@@ -885,18 +944,18 @@ header {
     display: flex;
     align-items: baseline;
     gap: 10px;
-    font-size: 14px;
+    font-size: 15px;
     padding: 4px 0;
 }
 
 .recruit-point i {
-    color: var(--primary);
+    color: var(--primary-dark);
 }
 
 .recruit-condition {
     width: 100%;
-    background-color: rgba(255, 255, 255, 0.65);
-    border-radius: 10px;
+    background-color: var(--white);
+    border-radius: 12px;
     padding: 15px 20px;
     margin-bottom: 25px;
 }
@@ -912,7 +971,7 @@ header {
 
 .recruit-condition i {
     width: 18px;
-    color: var(--primary);
+    color: var(--primary-dark);
     text-align: center;
 }
 
@@ -922,7 +981,7 @@ header {
 ======================================== */
 
 #company {
-    padding: 90px 0;
+    padding: 100px 0;
     background-color: var(--white);
 }
 
@@ -935,7 +994,7 @@ header {
 
 .company-info dl {
     display: grid;
-    grid-template-columns: 115px minmax(0, 1fr);
+    grid-template-columns: 120px minmax(0, 1fr);
     border-bottom: 1px solid var(--border);
 }
 
@@ -947,22 +1006,25 @@ header {
     display: flex;
     align-items: center;
 
-    padding: 17px 10px;
+    padding: 17px 12px;
 
+    background-color: var(--primary-light);
     color: var(--primary-dark);
+
     font-size: 14px;
     font-weight: 600;
 }
 
 .company-info dd {
-    padding: 17px 10px;
+    padding: 17px 15px;
     font-size: 14px;
     line-height: 1.9;
     overflow-wrap: anywhere;
 }
 
 .company-info dd a:hover {
-    color: var(--primary);
+    color: var(--primary-dark);
+    text-decoration: underline;
 }
 
 a.pdf {
@@ -981,7 +1043,7 @@ a.pdf {
 }
 
 a.pdf:hover {
-    background-color: var(--primary);
+    background-color: var(--primary-dark);
     color: var(--white);
 }
 
@@ -1003,7 +1065,7 @@ a.pdf:hover {
 ======================================== */
 
 #blog {
-    padding: 75px 0;
+    padding: 80px 0;
     background-color: var(--beige);
 }
 
@@ -1016,13 +1078,15 @@ a.pdf:hover {
     padding: 45px 60px;
 
     background-color: var(--white);
-    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    border-radius: 30px;
 }
 
 .blog-text h2 {
     font-family: var(--font-serif);
+    color: var(--primary-dark);
     font-size: 30px;
-    font-weight: 600;
+    font-weight: 500;
     margin-bottom: 15px;
 }
 
@@ -1049,11 +1113,11 @@ a.pdf:hover {
 
 footer {
     background-color: var(--primary);
-    color: var(--white);
+    color: #173D39;
 }
 
 footer .wrapper {
-    padding: 55px 0 20px;
+    padding: 60px 0 20px;
 }
 
 .footer-container {
@@ -1076,11 +1140,11 @@ footer .wrapper {
 
 .address {
     padding-left: 25px;
-    border-left: 1px solid rgba(255, 255, 255, 0.4);
+    border-left: 1px solid rgba(23, 61, 57, 0.3);
 }
 
 .address p {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.9;
     margin-bottom: 7px;
     overflow-wrap: anywhere;
@@ -1092,7 +1156,7 @@ footer .wrapper {
 }
 
 .address a:hover {
-    opacity: 0.7;
+    text-decoration: underline;
 }
 
 .footer-contact-btn {
@@ -1103,6 +1167,8 @@ footer .wrapper {
 
     padding: 17px 20px;
 
+    background-color: var(--white);
+    color: var(--primary-dark);
     border: 1px solid var(--white);
     border-radius: 50px;
 
@@ -1119,8 +1185,9 @@ footer .wrapper {
 }
 
 .footer-contact-btn:hover {
-    color: var(--primary);
-    background-color: var(--white);
+    color: var(--white);
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
 }
 
 .footer-nav {
@@ -1132,27 +1199,26 @@ footer .wrapper {
     margin-top: 40px;
     padding: 25px 0;
 
-    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    border-top: 1px solid rgba(23, 61, 57, 0.25);
 }
 
 .footer-nav a {
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .footer-nav a:hover {
-    opacity: 0.7;
+    text-decoration: underline;
 }
 
 .copyright {
     text-align: center;
     font-size: 12px;
-    opacity: 0.8;
 }
 
 
 /* ========================================
    recruit.html
-   既存の採用情報ページ用
+   採用情報ページ
 ======================================== */
 
 .recruit-info-mv {
@@ -1204,7 +1270,7 @@ footer .wrapper {
 
     font-family: var(--font-serif);
     font-size: 30px;
-    font-weight: 600;
+    font-weight: 500;
 
     margin-bottom: 25px;
 }
@@ -1225,7 +1291,7 @@ footer .wrapper {
     align-items: center;
     min-height: 65px;
     background-color: var(--primary);
-    color: var(--white);
+    color: #173D39;
 }
 
 .job-container p {
@@ -1275,7 +1341,7 @@ footer .wrapper {
 
 /* ========================================
    line.html
-   既存のお問い合わせページ用
+   お問い合わせページ
 ======================================== */
 
 .url {
@@ -1294,6 +1360,22 @@ footer .wrapper {
 
 .general p {
     margin-bottom: 25px;
+}
+
+.topic-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 20px 50px;
+    text-align: center;
+    border-left: none;
+}
+
+.topic-contact a {
+    justify-content: center;
 }
 
 .line-footer {

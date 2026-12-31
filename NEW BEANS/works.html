@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>活動案内｜ケアプランセンター ビィンズ</title><link href="img/favicon.ico" rel="icon"/><link href="https://unpkg.com/ress/dist/ress.min.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;family=Noto+Serif+JP:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="css/style.css" rel="stylesheet"/><link href="css/responsive.css" rel="stylesheet"/><style>
+
+        /* ========================================
+           基本設定
+        ======================================== */
+
+        .works-page {
+            --works-main: #5AB2AA;
+            --works-dark: #36736D;
+            --works-light: #E8F3EF;
+            --works-background: #F8F5EE;
+            --works-beige: #F0ECE3;
+            --works-text: #34453D;
+            --works-border: #DCE3D9;
+            --works-olive: #9DAF72;
+
+            background-color: var(--works-background);
+            color: var(--works-text);
+            font-family: inherit;
+            font-size: 15px;
+            line-height: 1.9;
+            letter-spacing: 0.04em;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .works-page *,
+        .works-page *::before,
+        .works-page *::after {
+            box-sizing: border-box;
+        }
+
+        .works-page .works-wrapper {
+            width: 88%;
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+
+        .works-page img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+
+        /* ========================================
+           メインビジュアル
+        ======================================== */
+
+        .works-page .works-hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            text-align: center;
+            padding: 65px 20px 45px;
+            background-color: var(--works-background);
+        }
+
+        .works-page .works-hero::before {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 280px;
+            top: -150px;
+            right: -100px;
+            background-color: #DFEBE1;
+            border-radius: 45% 55% 60% 40%;
+            transform: rotate(-20deg);
+            z-index: -1;
+        }
+
+        .works-page .works-hero::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 230px;
+            bottom: -150px;
+            left: -100px;
+            background-color: #EAE4D6;
+            border-radius: 55% 45% 40% 60%;
+            transform: rotate(20deg);
+            z-index: -1;
+        }
+
+        .works-page .works-english-title {
+            display: block;
+            color: var(--works-dark);
+            font-family: Georgia, serif;
+            font-size: clamp(40px, 6vw, 65px);
+            font-weight: 400;
+            font-style: italic;
+            letter-spacing: 0.06em;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .works-page .works-hero h1 {
+            color: var(--works-text);
+            font-family: "Yu Mincho",
+                         "Hiragino Mincho ProN",
+                         serif;
+            font-size: clamp(25px, 3.5vw, 34px);
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .works-page .works-hero-line {
+            width: 45px;
+            height: 2px;
+            background-color: var(--works-olive);
+            margin: 0 auto 18px;
+        }
+
+        .works-page .works-hero-description {
+            color: var(--works-dark);
+            font-size: 15px;
+            letter-spacing: 0.08em;
+            line-height: 1.9;
+        }
+
+
+        /* ========================================
+           活動案内全体
+        ======================================== */
+
+        .works-page #works {
+            width: 100%;
+            padding: 20px 0 50px;
+            background: transparent;
+            margin: 0;
+        }
+
+        .works-page .works-list {
+            display: flex;
+            flex-direction: column;
+            gap: 45px;
+        }
+
+
+        /* ========================================
+           活動カード
+        ======================================== */
+
+        .works-page .works-item {
+            position: relative;
+            display: grid;
+            grid-template-columns:
+                minmax(0, 1.05fr)
+                minmax(0, 1fr);
+            align-items: center;
+            gap: 45px;
+            padding: 10px 0;
+            margin: 0;
+            background: transparent;
+            border: none;
+            box-shadow: none;
+        }
+
+        .works-page .works-item:nth-child(even) {
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(0, 1.05fr);
+        }
+
+        .works-page .works-item:nth-child(even)
+        .works-photo {
+            order: 2;
+        }
+
+        .works-page .works-item:nth-child(even)
+        .works-content {
+            order: 1;
+        }
+
+
+        /* ========================================
+           写真
+        ======================================== */
+
+        .works-page .works-photo {
+            position: relative;
+            isolation: isolate;
+            min-width: 0;
+        }
+
+        .works-page .works-photo::before {
+            content: "";
+            position: absolute;
+            top: 12px;
+            left: -12px;
+            width: 100%;
+            height: 100%;
+            background-color: var(--works-light);
+            border-radius: 45px 15px 45px 15px;
+            z-index: -1;
+        }
+
+        .works-page .works-photo img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 45px 15px 45px 15px;
+        }
+
+        .works-page .works-item:nth-child(even)
+        .works-photo::before {
+            top: 12px;
+            left: 12px;
+            background-color: #EAE4D6;
+            border-radius: 15px 45px 15px 45px;
+        }
+
+        .works-page .works-item:nth-child(even)
+        .works-photo img {
+            border-radius: 15px 45px 15px 45px;
+        }
+
+
+        /* ========================================
+           活動内容の文章
+        ======================================== */
+
+        .works-page .works-content {
+            position: relative;
+            min-width: 0;
+            padding: 15px 5px;
+        }
+
+        .works-page .works-number {
+            display: block;
+            color: var(--works-olive);
+            font-family: Georgia, serif;
+            font-size: 45px;
+            font-style: italic;
+            font-weight: 400;
+            line-height: 1;
+            margin-bottom: 15px;
+        }
+
+        .works-page .works-subtitle {
+            color: var(--works-dark);
+            font-family: Georgia, serif;
+            font-size: 11px;
+            font-weight: 400;
+            letter-spacing: 0.18em;
+            line-height: 1.6;
+            margin-bottom: 5px;
+        }
+
+        .works-page .works-content h2 {
+            color: var(--works-dark);
+            font-family: "Yu Mincho",
+                         "Hiragino Mincho ProN",
+                         serif;
+            font-size: clamp(22px, 2.5vw, 28px);
+            font-weight: 500;
+            letter-spacing: 0.06em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .works-page .works-content h2::after {
+            content: "";
+            display: block;
+            width: 35px;
+            height: 2px;
+            background-color: var(--works-main);
+            margin-top: 12px;
+        }
+
+        .works-page .works-content p {
+            font-size: 15px;
+            line-height: 2.2;
+            text-align: left;
+            margin: 0;
+        }
+
+
+        /* ========================================
+           活動カード間の区切り
+        ======================================== */
+
+        .works-page .works-item:not(:last-child)::after {
+            content: "";
+            position: absolute;
+            bottom: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 45px;
+            height: 1px;
+            background-color: var(--works-border);
+        }
+
+
+        /* ========================================
+           お問い合わせ例
+        ======================================== */
+
+        .works-page .works-questions {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            background-color: var(--works-light);
+            border-radius: 40px 15px 40px 15px;
+            padding: 30px 40px;
+            margin: 45px 0 0;
+        }
+
+        .works-page .works-questions::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 180px;
+            top: -100px;
+            right: -70px;
+            background-color: #DCE9DF;
+            border-radius: 45% 55% 60% 40%;
+            transform: rotate(-20deg);
+            z-index: -1;
+        }
+
+        .works-page .works-questions-heading {
+            margin-bottom: 20px;
+        }
+
+        .works-page .works-questions-en {
+            display: block;
+            color: var(--works-dark);
+            font-family: Georgia, serif;
+            font-size: 11px;
+            letter-spacing: 0.2em;
+            margin-bottom: 5px;
+        }
+
+        .works-page .works-questions-heading h2 {
+            color: var(--works-dark);
+            font-family: "Yu Mincho",
+                         "Hiragino Mincho ProN",
+                         serif;
+            font-size: 25px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        .works-page .works-questions-list {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .works-page .works-question {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            padding: 15px 0;
+        }
+
+        .works-page .works-question + .works-question {
+            border-top: 1px solid #CCDCD2;
+        }
+
+        .works-page .works-question-mark {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 38px;
+            flex-shrink: 0;
+            color: var(--works-dark);
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 45% 55% 60% 40%;
+            font-family: Georgia, serif;
+            font-size: 23px;
+            font-style: italic;
+        }
+
+        .works-page .works-question p {
+            font-size: 14px;
+            line-height: 1.9;
+            padding-top: 5px;
+            margin: 0;
+        }
+
+
+        /* ========================================
+           タブレット
+        ======================================== */
+
+        @media screen and (max-width: 900px) {
+
+            .works-page .works-wrapper {
+                width: 90%;
+            }
+
+            .works-page .works-list {
+                gap: 35px;
+            }
+
+            .works-page .works-item {
+                gap: 30px;
+            }
+
+            .works-page .works-content h2 {
+                font-size: 23px;
+                margin-bottom: 15px;
+            }
+
+            .works-page .works-content p {
+                font-size: 14px;
+                line-height: 2;
+            }
+
+            .works-page .works-number {
+                font-size: 38px;
+                margin-bottom: 10px;
+            }
+
+            .works-page .works-photo img,
+            .works-page .works-photo::before {
+                border-radius: 30px 12px 30px 12px;
+            }
+
+            .works-page .works-item:nth-child(even)
+            .works-photo img,
+            .works-page .works-item:nth-child(even)
+            .works-photo::before {
+                border-radius: 12px 30px 12px 30px;
+            }
+
+            .works-page .works-questions {
+                padding: 25px 30px;
+            }
+
+        }
+
+
+        /* ========================================
+           スマートフォン
+        ======================================== */
+
+        @media screen and (max-width: 600px) {
+
+            .works-page .works-wrapper {
+                width: 88%;
+            }
+
+            .works-page .works-hero {
+                padding: 40px 15px 30px;
+            }
+
+            .works-page .works-english-title {
+                font-size: 45px;
+                margin-bottom: 10px;
+            }
+
+            .works-page .works-hero h1 {
+                font-size: 25px;
+                letter-spacing: 0.06em;
+            }
+
+            .works-page .works-hero-description {
+                font-size: 13px;
+            }
+
+            .works-page .works-hero::before {
+                width: 230px;
+                height: 170px;
+                top: -90px;
+                right: -60px;
+            }
+
+            .works-page .works-hero::after {
+                width: 220px;
+                height: 150px;
+                bottom: -100px;
+                left: -70px;
+            }
+
+            .works-page #works {
+                padding: 15px 0 35px;
+            }
+
+            .works-page .works-list {
+                gap: 30px;
+            }
+
+            .works-page .works-item,
+            .works-page .works-item:nth-child(even) {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                padding: 5px 0;
+            }
+
+            .works-page .works-item:nth-child(even)
+            .works-photo,
+            .works-page .works-item:nth-child(even)
+            .works-content {
+                order: initial;
+            }
+
+            .works-page .works-photo img {
+                aspect-ratio: 16 / 10;
+            }
+
+            .works-page .works-photo::before {
+                top: 8px;
+                left: -8px;
+            }
+
+            .works-page .works-item:nth-child(even)
+            .works-photo::before {
+                top: 8px;
+                left: 8px;
+            }
+
+            .works-page .works-content {
+                padding: 8px 2px 5px;
+            }
+
+            .works-page .works-number {
+                font-size: 32px;
+                margin-bottom: 8px;
+            }
+
+            .works-page .works-subtitle {
+                font-size: 10px;
+            }
+
+            .works-page .works-content h2 {
+                font-size: 23px;
+                margin-bottom: 12px;
+            }
+
+            .works-page .works-content h2::after {
+                margin-top: 10px;
+            }
+
+            .works-page .works-content p {
+                font-size: 14px;
+                line-height: 2.1;
+            }
+
+            .works-page .works-item:not(:last-child)::after {
+                bottom: -15px;
+            }
+
+            .works-page .works-questions {
+                padding: 22px;
+                margin-top: 30px;
+                border-radius: 25px 12px 25px 12px;
+            }
+
+            .works-page .works-questions-heading h2 {
+                font-size: 22px;
+            }
+
+            .works-page .works-questions-heading {
+                margin-bottom: 10px;
+            }
+
+            .works-page .works-question {
+                gap: 10px;
+                padding: 12px 0;
+            }
+
+            .works-page .works-question-mark {
+                width: 30px;
+                height: 28px;
+                font-size: 19px;
+            }
+
+            .works-page .works-question p {
+                font-size: 13px;
+                padding-top: 0;
+            }
+
+        }
+
+    </style></head><body><header>
+<a class="logo" href="index.html">
+<img alt="ビィンズのロゴ" src="img/logo.png"/>
+<div class="logo-text">
+<p>ケアプランセンター</p>
+<span>ビィンズ</span>
+</div>
+</a>
+<nav class="pc">
+<ul>
+<li>
+<a href="office.html">
+                        事務所紹介
+                    </a>
+</li>
+<li>
+<a aria-current="page" href="works.html">活動案内</a>
+</li>
+<li>
+<a href="index.html#recruit">採用情報</a>
+</li>
+<li>
+<a href="index.html#company">会社概要</a>
+</li>
+<li>
+<a href="index.html#blog">ブログ</a>
+</li>
+</ul>
+<div class="contact">
+<a href="line.html">
+<i class="fa-regular fa-envelope"></i>
+
+                    お問い合わせ
+
+                </a>
+</div>
+</nav>
+<div class="toggle-btn">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<nav class="sp">
+<ul>
+<li>
+<a href="office.html">
+                        事務所紹介
+                    </a>
+</li>
+<li>
+<a aria-current="page" href="works.html">活動案内</a>
+</li>
+<li>
+<a href="index.html#recruit">採用情報</a>
+</li>
+<li>
+<a href="index.html#company">会社概要</a>
+</li>
+<li>
+<a href="index.html#blog">ブログ</a>
+</li>
+<li>
+<a href="line.html">お問い合わせ</a>
+</li>
+</ul>
+</nav>
+</header><main class="works-page">
+<!-- メインビジュアル -->
+<section class="works-hero">
+<span class="works-english-title">
+                Works
+            </span>
+<h1>
+                私たちの日々の活動
+            </h1>
+<div class="works-hero-line"></div>
+<p class="works-hero-description">
+                一人ひとりの暮らしに寄り添って。
+            </p>
+</section>
+<!-- ========================================
+             活動案内
+        ======================================== -->
+<section id="works">
+<div class="works-wrapper">
+<div class="works-list">
+<!-- ========================================
+                         01 利用者宅訪問
+                    ======================================== -->
+<article class="works-item">
+<div class="works-photo">
+<img alt="利用者宅訪問" fetchpriority="high" src="img/works1.jpg"/>
+</div>
+<div class="works-content">
+<span class="works-number">
+                                01
+                            </span>
+<div class="works-subtitle">
+                                HOME VISIT
+                            </div>
+<h2>
+                                利用者宅訪問
+                            </h2>
+<p>
+                                私たちは利用者のご自宅を訪問します。
+                                門扉の前に立ったときから、
+                                環境を観察するケアマネの仕事は始まります。
+                            </p>
+</div>
+</article>
+<!-- ========================================
+                         02 利用者面談
+                    ======================================== -->
+<article class="works-item">
+<div class="works-photo">
+<img alt="利用者面談" loading="lazy" src="img/works2.jpg"/>
+</div>
+<div class="works-content">
+<span class="works-number">
+                                02
+                            </span>
+<div class="works-subtitle">
+                                CONSULTATION
+                            </div>
+<h2>
+                                利用者面談
+                            </h2>
+<p>
+                                その人の困りごとに向き合います。
+                                様々な方法を提案しながら、
+                                表現されている困りごとの
+                                本当の意味を探ります。
+                            </p>
+</div>
+</article>
+<!-- ========================================
+                         03 サービス担当者会議
+                    ======================================== -->
+<article class="works-item">
+<div class="works-photo">
+<img alt="サービス担当者会議" loading="lazy" src="img/works3.jpg"/>
+</div>
+<div class="works-content">
+<span class="works-number">
+                                03
+                            </span>
+<div class="works-subtitle">
+                                CARE TEAM MEETING
+                            </div>
+<h2>
+                                サービス担当者会議
+                            </h2>
+<p>
+                                ご本人、ご家族、サービス事業所が
+                                一堂に会して、利用者様のより良い生活を
+                                支援するための協議を行います。
+                            </p>
+</div>
+</article>
+<!-- ========================================
+                         04 社内業務
+                    ======================================== -->
+<article class="works-item">
+<div class="works-photo">
+<img alt="社内業務" loading="lazy" src="img/works4.jpg"/>
+</div>
+<div class="works-content">
+<span class="works-number">
+                                04
+                            </span>
+<div class="works-subtitle">
+                                OFFICE WORK
+                            </div>
+<h2>
+                                社内業務
+                            </h2>
+<p>
+                                相談業務も私たちの仕事です。
+                                利用者として契約した方々ばかりではなく、
+                                一般の方からの介護に関するご相談も
+                                承っています。
+                            </p>
+</div>
+</article>
+</div>
+<!-- ========================================
+                     お問い合わせ例
+                ======================================== -->
+<section class="works-questions">
+<div class="works-questions-heading">
+<span class="works-questions-en">
+                            CONSULTATION EXAMPLES
+                        </span>
+<h2>
+                            お問い合わせ例
+                        </h2>
+</div>
+<div class="works-questions-list">
+<!-- 質問01 -->
+<div class="works-question">
+<span class="works-question-mark">
+                                Q.
+                            </span>
+<p>
+                                歩行器の購入とレンタルには
+                                どのような違いがありますか？
+                            </p>
+</div>
+<!-- 質問02 -->
+<div class="works-question">
+<span class="works-question-mark">
+                                Q.
+                            </span>
+<p>
+                                75歳の一人暮らしです。
+                                病気になったときに備えて、
+                                準備しておくことはありますか？
+                            </p>
+</div>
+<!-- 質問03 -->
+<div class="works-question">
+<span class="works-question-mark">
+                                Q.
+                            </span>
+<p>
+                                家族での介護が大変になってきました。
+                                誰に何を手伝ってもらえばよいですか？
+                            </p>
+</div>
+</div>
+</section>
+</div>
+</section>
+</main><footer>
+<div class="wrapper">
+<div class="footer-container">
+<div class="footer-brand">
+<a class="logo" href="index.html">
+<img alt="ビィンズのロゴ" src="img/logo.png"/>
+<div class="logo-text">
+<p>ケアプランセンター</p>
+<span>ビィンズ</span>
+</div>
+</a>
+<p class="footer-message">
+
+                        すべての人に<br/>
+
+                        やさしさとゆたかさを。
+
+                    </p>
+</div>
+<div class="address">
+<p>
+<i class="fa-solid fa-location-dot"></i>
+
+                        〒480-0202<br/>
+
+                        愛知県西春日井郡豊山町<br/>
+
+                        大字豊場字伊勢山366番地
+
+                    </p>
+<p>
+<i class="fa-solid fa-phone"></i>
+<a href="tel:0568975756">
+
+                            0568-97-5756
+
+                        </a>
+</p>
+<p>
+<i class="fa-solid fa-fax"></i>
+
+                        0568-97-4142
+
+                    </p>
+<p>
+<i class="fa-regular fa-envelope"></i>
+<a href="mailto:2525beans@mediacat.ne.jp">
+
+                            2525beans@mediacat.ne.jp
+
+                        </a>
+</p>
+</div>
+<div class="footer-contact">
+<a class="footer-contact-btn" href="line.html">
+<i class="fa-regular fa-envelope"></i>
+<span>
+
+                            お問い合わせ<br/>
+<small>
+
+                                お電話・メール・LINE
+
+                            </small>
+</span>
+<i class="fa-solid fa-chevron-right"></i>
+</a>
+</div>
+</div>
+<nav class="footer-nav">
+<a href="office.html">
+                    事務所紹介
+                </a>
+<a aria-current="page" href="works.html">
+                    活動案内
+                </a>
+<a href="index.html#recruit">
+                    採用情報
+                </a>
+<a href="index.html#company">
+                    会社概要
+                </a>
+<a href="index.html#blog">
+                    ブログ
+                </a>
+</nav>
+<div class="copyright">
+<small>
+
+                    © 合同会社 ビィンズ All rights reserved.
+
+                </small>
+</div>
+</div>
+</footer><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script><script src="js/main.js"></script></body></html>

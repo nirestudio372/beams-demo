@@ -1,100 +1,438 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ケアプランセンター ビィンズ</title>
-    <meta name="description" content="介護">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>お問い合わせ｜ケアプランセンター ビィンズ</title>
+
+    <meta name="description"
+          content="ケアプランセンタービィンズへのお問い合わせ。お電話・メール・LINEでご相談いただけます。">
+
     <link rel="icon" href="img/favicon.ico">
-    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-        integrity="sha512-..." crossorigin="anonymous" />
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/ress/dist/ress.min.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&display=swap"
+          rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+
     <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
 </head>
 
+
 <body>
+
+
+    <!-- ========================================
+         共通ヘッダー
+    ======================================== -->
+
     <header>
+
         <a href="index.html" class="logo">
-            <img src="img/logo.png" alt="会社のロゴ">
-            <p>ケアプランセンタービィンズ</p>
+
+            <img src="img/logo.png"
+                 alt="ビィンズのロゴ">
+
+            <div class="logo-text">
+
+                <p>ケアプランセンター</p>
+
+                <span>ビィンズ</span>
+
+            </div>
+
         </a>
 
+
+        <!-- PCナビゲーション -->
+
         <nav class="pc">
+
             <ul>
-                <li><a href="index.html#office">事務所紹介</a></li>
-                <li><a href="index.html#works">活動案内</a></li>
-                <li><a href="index.html#recruit">採用情報</a></li>
-                <li><a href="index.html#company">会社概要</a></li>
-                <li><a href="index.html#blog">ブログ</a></li>
+
+                <li>
+                    <a href="office.html">事務所紹介</a>
+                </li>
+
+                <li>
+                    <a href="works.html">活動案内</a>
+                </li>
+
+                <li>
+                    <a href="index.html#recruit">採用情報</a>
+                </li>
+
+                <li>
+                    <a href="index.html#company">会社概要</a>
+                </li>
+
+                <li>
+                    <a href="index.html#blog">ブログ</a>
+                </li>
+
             </ul>
+
 
             <div class="contact">
-                <a href="line.html">お問い合わせ</a>
+
+                <a href="line.html" aria-current="page">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    お問い合わせ
+
+                </a>
+
             </div>
+
         </nav>
+
+
+        <!-- ハンバーガーメニュー -->
 
         <div class="toggle-btn">
+
             <span></span>
             <span></span>
             <span></span>
+
         </div>
+
+
+        <!-- スマートフォンナビゲーション -->
 
         <nav class="sp">
+
             <ul>
-                <li><a href="index.html#office">事務所紹介</a></li>
-                <li><a href="index.html#works">活動案内</a></li>
-                <li><a href="index.html#rectuit">採用情報</a></li>
-                <li><a href="index.html#company">会社概要</a></li>
-                <li><a href="index.html#blog">ブログ</a></li>
-                <li><a href="line.html">お問い合わせ</a></li>
+
+                <li>
+                    <a href="office.html">事務所紹介</a>
+                </li>
+
+                <li>
+                    <a href="works.html">活動案内</a>
+                </li>
+
+                <li>
+                    <a href="index.html#recruit">採用情報</a>
+                </li>
+
+                <li>
+                    <a href="index.html#company">会社概要</a>
+                </li>
+
+                <li>
+                    <a href="index.html#blog">ブログ</a>
+                </li>
+
+                <li>
+                    <a href="line.html" aria-current="page">
+                        お問い合わせ
+                    </a>
+                </li>
+
             </ul>
+
         </nav>
+
     </header>
 
+
+    <!-- ========================================
+         お問い合わせ
+    ======================================== -->
+
     <main>
+
         <div class="line-container">
+
+
+            <!-- LINE友だち追加 -->
+
             <div class="url">
-                <a href="https://lin.ee/RNlW1Oo"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png"
-                        alt="友だち追加" height="36" border="0"></a>
-                <p>友達登録後、応募フォームにお進みください。</p>
+
+                <a href="https://lin.ee/RNlW1Oo">
+
+                    <img
+                        src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png"
+                        alt="LINE友だち追加"
+                        height="36"
+                    >
+
+                </a>
+
+                <p>
+
+                    友達登録後、応募フォームにお進みください。
+
+                </p>
+
             </div>
+
+
+            <!-- 一般のお問い合わせ -->
+
             <div class="general">
-                <p>一般のお問い合わせは下記メール、電話、またはLINEお友達登録にてお願いします。</p>
+
+                <p>
+
+                    一般のお問い合わせは下記メール、
+                    電話、またはLINEお友達登録にてお願いします。
+
+                </p>
+
                 <p>⬇︎</p>
- <div class="topic-contact">
-                            <p>tel:<a href="tel:0568-97-5756" class="tell-link">0568-97-5756</a></p>
-                            <p class="e-mail">mail:<a href="mailto:2525beans@mediacat.ne.jp">
-                                    2525beans@mediacat.ne.jp
-                                </a></p>
+
+
+                <div class="topic-contact">
+
+
+                    <!-- 電話 -->
+
+                    <p>
+
+                        tel:
+
+                        <a href="tel:0568975756"
+                           class="tell-link">
+
+                            0568-97-5756
+
+                        </a>
+
+                    </p>
+
+
+                    <!-- メール -->
+
+                    <p class="e-mail">
+
+                        mail:
+
+                        <a href="mailto:2525beans@mediacat.ne.jp">
+
+                            2525beans@mediacat.ne.jp
+
+                        </a>
+
+                    </p>
+
+                </div>
+
             </div>
+
         </div>
+
     </main>
 
-    <footer class="line-footer">
+
+    <!-- ========================================
+         共通フッター
+    ======================================== -->
+
+    <footer>
+
         <div class="wrapper">
-            <div class="logo">
-                <img src="img/logo.png" alt="会社のロゴ">
-                <p>ケアプランセンタービィンズ</p>
+
+            <div class="footer-container">
+
+
+                <!-- ロゴ・メッセージ -->
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+
+                        <img src="img/logo.png"
+                             alt="ビィンズのロゴ">
+
+                        <div class="logo-text">
+
+                            <p>ケアプランセンター</p>
+
+                            <span>ビィンズ</span>
+
+                        </div>
+
+                    </a>
+
+
+                    <p class="footer-message">
+
+                        すべての人に<br>
+
+                        やさしさとゆたかさを。
+
+                    </p>
+
+                </div>
+
+
+                <!-- 所在地・連絡先 -->
+
+                <div class="address">
+
+                    <p>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        〒480-0202<br>
+
+                        愛知県西春日井郡豊山町<br>
+
+                        大字豊場字伊勢山366番地
+
+                    </p>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <a href="tel:0568975756">
+
+                            0568-97-5756
+
+                        </a>
+
+                    </p>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-fax"></i>
+
+                        0568-97-4142
+
+                    </p>
+
+
+                    <p>
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <a href="mailto:2525beans@mediacat.ne.jp">
+
+                            2525beans@mediacat.ne.jp
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+
+                <!-- お問い合わせボタン -->
+
+                <div class="footer-contact">
+
+                    <a href="line.html"
+                       class="footer-contact-btn">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <span>
+
+                            お問い合わせ<br>
+
+                            <small>
+
+                                お電話・メール・LINE
+
+                            </small>
+
+                        </span>
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </a>
+
+                </div>
+
             </div>
 
-            <div class="address">
-                <p>〒480-0202 愛知県西春日井郡豊山町大字豊場字伊勢山366番地<br>
-                    tel:0568-97-5756<br>
-                    fax:0568-97-4142<br>
-                    mail:2525beans@mediacat.ne.jp<br>
-                    ©︎ 合同会社 ビィンズ All rights reserved.
-                </p>
+
+            <!-- フッターナビゲーション -->
+
+            <nav class="footer-nav">
+
+                <a href="office.html">
+
+                    事務所紹介
+
+                </a>
+
+                <a href="works.html">
+
+                    活動案内
+
+                </a>
+
+                <a href="index.html#recruit">
+
+                    採用情報
+
+                </a>
+
+                <a href="index.html#company">
+
+                    会社概要
+
+                </a>
+
+                <a href="index.html#blog">
+
+                    ブログ
+
+                </a>
+
+            </nav>
+
+
+            <!-- コピーライト -->
+
+            <div class="copyright">
+
+                <small>
+
+                    &copy; 合同会社 ビィンズ All rights reserved.
+
+                </small>
+
             </div>
+
         </div>
+
     </footer>
+
+
+    <!-- 共通JavaScript -->
+
     <script src="js/main.js"></script>
+
+
 </body>
 
 </html>

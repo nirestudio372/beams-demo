@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>事務所紹介｜ケアプランセンター ビィンズ</title><link href="img/favicon.ico" rel="icon"/><link href="https://unpkg.com/ress/dist/ress.min.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;family=Noto+Serif+JP:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="css/style.css" rel="stylesheet"/><link href="css/responsive.css" rel="stylesheet"/><style>
+
+        /* ========================================
+           基本設定
+        ======================================== */
+
+        .office-page {
+
+            --office-main: #5AB2AA;
+            --office-dark: #36736D;
+            --office-light: #E8F3EF;
+            --office-background: #F8F5EE;
+            --office-beige: #F0ECE3;
+            --office-text: #34453D;
+            --office-border: #DCE3D9;
+            --office-olive: #9DAF72;
+
+            width: 100%;
+            overflow: hidden;
+
+            background-color: var(--office-background);
+            color: var(--office-text);
+
+            font-family: inherit;
+            font-size: 15px;
+            line-height: 1.9;
+            letter-spacing: 0.04em;
+
+        }
+
+        .office-page *,
+        .office-page *::before,
+        .office-page *::after {
+
+            box-sizing: border-box;
+
+        }
+
+        .office-page .office-wrapper {
+
+            width: 88%;
+            max-width: 1080px;
+            margin: 0 auto;
+
+        }
+
+        .office-page img {
+
+            display: block;
+            width: 100%;
+            height: auto;
+
+        }
+
+        .office-page a {
+
+            text-decoration: none;
+
+        }
+
+
+        /* ========================================
+           メインビジュアル
+        ======================================== */
+
+        .office-page .office-hero {
+
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+
+            text-align: center;
+
+            padding: 65px 20px 45px;
+
+            background-color: var(--office-background);
+
+        }
+
+        .office-page .office-hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 420px;
+            height: 280px;
+
+            top: -150px;
+            right: -100px;
+
+            background-color: #DFEBE1;
+
+            border-radius: 45% 55% 60% 40%;
+
+            transform: rotate(-20deg);
+
+            z-index: -1;
+
+        }
+
+        .office-page .office-hero::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 350px;
+            height: 230px;
+
+            bottom: -150px;
+            left: -100px;
+
+            background-color: #EAE4D6;
+
+            border-radius: 55% 45% 40% 60%;
+
+            transform: rotate(20deg);
+
+            z-index: -1;
+
+        }
+
+        .office-page .office-english-title {
+
+            display: block;
+
+            color: var(--office-dark);
+
+            font-family: Georgia, serif;
+
+            font-size: clamp(40px, 6vw, 65px);
+
+            font-weight: 400;
+            font-style: italic;
+
+            letter-spacing: 0.06em;
+
+            line-height: 1.3;
+
+            margin-bottom: 12px;
+
+        }
+
+        .office-page .office-hero h1 {
+
+            color: var(--office-text);
+
+            font-family:
+                "Yu Mincho",
+                "Hiragino Mincho ProN",
+                serif;
+
+            font-size: clamp(25px, 3.5vw, 34px);
+
+            font-weight: 500;
+
+            letter-spacing: 0.12em;
+
+            line-height: 1.6;
+
+            margin-bottom: 15px;
+
+        }
+
+        .office-page .office-hero-line {
+
+            width: 45px;
+            height: 2px;
+
+            background-color: var(--office-olive);
+
+            margin: 0 auto 18px;
+
+        }
+
+        .office-page .office-hero-description {
+
+            color: var(--office-dark);
+
+            font-size: 15px;
+
+            letter-spacing: 0.08em;
+
+            line-height: 1.9;
+
+        }
+
+
+        /* ========================================
+           事務所紹介全体
+        ======================================== */
+
+        .office-page #office {
+
+            width: 100%;
+
+            padding: 20px 0 50px;
+
+            margin: 0;
+
+            background: transparent;
+
+        }
+
+
+        /* ========================================
+           01 事務所
+        ======================================== */
+
+        .office-page .office-main-photo {
+
+            position: relative;
+            isolation: isolate;
+
+            margin-bottom: 30px;
+
+        }
+
+        .office-page .office-main-photo::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 100%;
+            height: 100%;
+
+            top: 12px;
+            left: -12px;
+
+            background-color: var(--office-light);
+
+            border-radius: 50px 15px 50px 15px;
+
+            z-index: -1;
+
+        }
+
+        .office-page .office-main-photo img {
+
+            width: 100%;
+
+            aspect-ratio: 16 / 8;
+
+            object-fit: cover;
+            object-position: center;
+
+            border-radius: 50px 15px 50px 15px;
+
+        }
+
+        .office-page .office-main-content {
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 0.8fr)
+                minmax(0, 1.2fr);
+
+            align-items: start;
+
+            gap: 35px;
+
+            padding: 10px 5px;
+
+        }
+
+
+        /* ========================================
+           見出し共通
+        ======================================== */
+
+        .office-page .office-heading {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 20px;
+
+            margin-bottom: 15px;
+
+        }
+
+        .office-page .office-number {
+
+            display: block;
+
+            color: var(--office-olive);
+
+            font-family: Georgia, serif;
+
+            font-size: 45px;
+
+            font-style: italic;
+            font-weight: 400;
+
+            line-height: 1;
+
+            flex-shrink: 0;
+
+        }
+
+        .office-page .office-heading-text {
+
+            min-width: 0;
+
+        }
+
+        .office-page .office-subtitle {
+
+            color: var(--office-dark);
+
+            font-family: Georgia, serif;
+
+            font-size: 11px;
+
+            letter-spacing: 0.18em;
+
+            line-height: 1.6;
+
+            margin-bottom: 5px;
+
+        }
+
+        .office-page .office-heading h2 {
+
+            color: var(--office-dark);
+
+            font-family:
+                "Yu Mincho",
+                "Hiragino Mincho ProN",
+                serif;
+
+            font-size: 28px;
+
+            font-weight: 500;
+
+            line-height: 1.6;
+
+            letter-spacing: 0.06em;
+
+            text-align: left;
+
+            margin: 0;
+
+        }
+
+        .office-page .office-heading-line {
+
+            width: 35px;
+            height: 2px;
+
+            background-color: var(--office-main);
+
+            margin: 15px 0 20px;
+
+        }
+
+
+        /* ========================================
+           事務所説明
+        ======================================== */
+
+        .office-page .office-main-description p {
+
+            font-size: 15px;
+
+            line-height: 2.2;
+
+            text-align: left;
+
+            margin: 0;
+
+        }
+
+        .office-page .office-main-description p + p {
+
+            margin-top: 15px;
+
+        }
+
+
+        /* ========================================
+           駐車場のご案内
+        ======================================== */
+
+        .office-page .office-parking {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 20px;
+
+            background-color: var(--office-light);
+
+            border-radius: 30px 12px 30px 12px;
+
+            padding: 20px 25px;
+
+            margin: 20px 0 0;
+
+        }
+
+        .office-page .office-parking-icon {
+
+            display: flex;
+
+            justify-content: center;
+            align-items: center;
+
+            width: 65px;
+            height: 60px;
+
+            flex-shrink: 0;
+
+            background-color: rgba(255, 255, 255, 0.7);
+
+            color: var(--office-dark);
+
+            border-radius: 45% 55% 60% 40%;
+
+            font-size: 25px;
+
+        }
+
+        .office-page .office-parking-text {
+
+            flex: 1;
+
+            min-width: 0;
+
+        }
+
+        .office-page .office-parking-text h3 {
+
+            color: var(--office-dark);
+
+            font-family:
+                "Yu Mincho",
+                "Hiragino Mincho ProN",
+                serif;
+
+            font-size: 19px;
+
+            font-weight: 500;
+
+            line-height: 1.6;
+
+            margin-bottom: 5px;
+
+        }
+
+        .office-page .office-parking-text p {
+
+            font-size: 14px;
+
+            line-height: 1.9;
+
+            margin: 0;
+
+        }
+
+
+        /* ========================================
+           相談スペース
+        ======================================== */
+
+        .office-page .office-room-section {
+
+            padding: 45px 0 0;
+
+            margin-top: 35px;
+
+            border-top: 1px solid var(--office-border);
+
+        }
+
+        .office-page .office-room-heading {
+
+            text-align: center;
+
+            margin-bottom: 30px;
+
+        }
+
+        .office-page .office-room-en {
+
+            display: block;
+
+            color: var(--office-dark);
+
+            font-family: Georgia, serif;
+
+            font-size: 13px;
+
+            letter-spacing: 0.2em;
+
+            margin-bottom: 8px;
+
+        }
+
+        .office-page .office-room-heading h2 {
+
+            color: var(--office-dark);
+
+            font-family:
+                "Yu Mincho",
+                "Hiragino Mincho ProN",
+                serif;
+
+            font-size: 27px;
+
+            font-weight: 500;
+
+            letter-spacing: 0.08em;
+
+            line-height: 1.6;
+
+            margin-bottom: 12px;
+
+        }
+
+        .office-page .office-room-heading::after {
+
+            content: "";
+
+            display: block;
+
+            width: 35px;
+            height: 2px;
+
+            background-color: var(--office-olive);
+
+            margin: 15px auto 0;
+
+        }
+
+
+        /* ========================================
+           相談室・相談コーナー
+        ======================================== */
+
+        .office-page .office-room-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+
+            gap: 40px;
+
+        }
+
+        .office-page .office-room-card {
+
+            min-width: 0;
+
+            padding: 0;
+
+            margin: 0;
+
+            background: transparent;
+
+            border: none;
+
+            box-shadow: none;
+
+        }
+
+        .office-page .office-room-photo {
+
+            position: relative;
+
+            isolation: isolate;
+
+            margin-bottom: 25px;
+
+        }
+
+        .office-page .office-room-photo::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 100%;
+            height: 100%;
+
+            top: 10px;
+            left: -10px;
+
+            background-color: var(--office-light);
+
+            border-radius: 35px 12px 35px 12px;
+
+            z-index: -1;
+
+        }
+
+        .office-page .office-room-photo img {
+
+            width: 100%;
+
+            aspect-ratio: 4 / 3;
+
+            object-fit: cover;
+
+            object-position: center;
+
+            border-radius: 35px 12px 35px 12px;
+
+        }
+
+        .office-page .office-room-card:nth-child(even)
+        .office-room-photo::before {
+
+            left: 10px;
+
+            background-color: #EAE4D6;
+
+            border-radius: 12px 35px 12px 35px;
+
+        }
+
+        .office-page .office-room-card:nth-child(even)
+        .office-room-photo img {
+
+            border-radius: 12px 35px 12px 35px;
+
+        }
+
+        .office-page .office-room-content {
+
+            padding: 5px;
+
+        }
+
+        .office-page .office-room-content .office-number {
+
+            font-size: 38px;
+
+        }
+
+        .office-page .office-room-content
+        .office-heading h2 {
+
+            font-size: 25px;
+
+        }
+
+        .office-page .office-room-content p {
+
+            font-size: 15px;
+
+            line-height: 2.2;
+
+            text-align: left;
+
+            margin: 0;
+
+        }
+
+        .office-page .office-room-content p + p {
+
+            margin-top: 12px;
+
+        }
+
+
+        /* ========================================
+           フロア表示
+        ======================================== */
+
+        .office-page .office-floor {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 7px;
+
+            background-color: var(--office-light);
+
+            color: var(--office-dark);
+
+            padding: 5px 14px;
+
+            border-radius: 30px;
+
+            font-family: Georgia, serif;
+
+            font-size: 13px;
+
+            letter-spacing: 0.08em;
+
+            margin-bottom: 15px;
+
+        }
+
+        .office-page .office-floor i {
+
+            font-size: 12px;
+
+        }
+
+
+        /* ========================================
+           アクセス
+        ======================================== */
+
+        .office-page .office-access {
+
+            position: relative;
+
+            isolation: isolate;
+
+            overflow: hidden;
+
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(0, 1fr);
+
+            align-items: center;
+
+            gap: 30px;
+
+            background-color: var(--office-light);
+
+            border-radius: 40px 15px 40px 15px;
+
+            padding: 35px 40px;
+
+            margin-top: 45px;
+
+        }
+
+        .office-page .office-access::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 250px;
+            height: 200px;
+
+            top: -120px;
+            right: -70px;
+
+            background-color: #DCE9DF;
+
+            border-radius: 45% 55% 60% 40%;
+
+            transform: rotate(-20deg);
+
+            z-index: -1;
+
+        }
+
+        .office-page .office-access-en {
+
+            display: block;
+
+            color: var(--office-dark);
+
+            font-family: Georgia, serif;
+
+            font-size: 30px;
+
+            font-style: italic;
+
+            font-weight: 400;
+
+            line-height: 1.4;
+
+            letter-spacing: 0.05em;
+
+            margin-bottom: 8px;
+
+        }
+
+        .office-page .office-access h2 {
+
+            color: var(--office-dark);
+
+            font-family:
+                "Yu Mincho",
+                "Hiragino Mincho ProN",
+                serif;
+
+            font-size: 24px;
+
+            font-weight: 500;
+
+            line-height: 1.6;
+
+            letter-spacing: 0.08em;
+
+            text-align: left;
+
+            margin-bottom: 20px;
+
+        }
+
+        .office-page .office-access-address {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 12px;
+
+            font-size: 14px;
+
+            line-height: 1.9;
+
+        }
+
+        .office-page .office-access-address i {
+
+            color: var(--office-dark);
+
+            font-size: 18px;
+
+            padding-top: 5px;
+
+        }
+
+        .office-page .office-access-phone {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            margin-top: 12px;
+
+            color: var(--office-dark);
+
+            font-size: 20px;
+
+            letter-spacing: 0.06em;
+
+        }
+
+        .office-page .office-access-phone i {
+
+            font-size: 16px;
+
+        }
+
+        .office-page .office-access-phone a {
+
+            color: inherit;
+
+        }
+
+
+        /* ========================================
+           アクセス・お問い合わせボタン
+        ======================================== */
+
+        .office-page .office-access-buttons {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 12px;
+
+        }
+
+        .office-page .office-access-btn {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 12px;
+
+            width: 100%;
+
+            background-color: var(--office-main);
+
+            color: #FFFFFF;
+
+            padding: 16px 22px;
+
+            border: 1px solid var(--office-main);
+
+            border-radius: 35px;
+
+            font-size: 14px;
+
+            letter-spacing: 0.04em;
+
+            transition:
+                background-color 0.3s,
+                color 0.3s;
+
+        }
+
+        .office-page .office-access-btn span {
+
+            flex: 1;
+
+            text-align: center;
+
+        }
+
+        .office-page .office-access-btn i {
+
+            flex-shrink: 0;
+
+        }
+
+        .office-page .office-access-btn:hover {
+
+            background-color: var(--office-dark);
+
+            border-color: var(--office-dark);
+
+        }
+
+        .office-page .office-map-btn {
+
+            background-color: rgba(255, 255, 255, 0.75);
+
+            color: var(--office-dark);
+
+            border-color: #B9CEC1;
+
+        }
+
+        .office-page .office-map-btn:hover {
+
+            background-color: #FFFFFF;
+
+            color: var(--office-dark);
+
+            border-color: var(--office-dark);
+
+        }
+
+        .office-page a:focus-visible {
+
+            outline: 2px solid var(--office-dark);
+
+            outline-offset: 4px;
+
+        }
+
+
+        /* ========================================
+           タブレット
+        ======================================== */
+
+        @media screen and (max-width: 900px) {
+
+            .office-page .office-wrapper {
+
+                width: 90%;
+
+            }
+
+            .office-page .office-main-photo img {
+
+                aspect-ratio: 16 / 10;
+
+            }
+
+            .office-page .office-main-content {
+
+                gap: 25px;
+
+            }
+
+            .office-page .office-heading {
+
+                gap: 15px;
+
+            }
+
+            .office-page .office-number {
+
+                font-size: 38px;
+
+            }
+
+            .office-page .office-heading h2 {
+
+                font-size: 25px;
+
+            }
+
+            .office-page .office-main-description p,
+
+            .office-page .office-room-content p {
+
+                font-size: 14px;
+
+                line-height: 2;
+
+            }
+
+            .office-page .office-room-grid {
+
+                gap: 25px;
+
+            }
+
+            .office-page .office-room-content
+            .office-heading h2 {
+
+                font-size: 23px;
+
+            }
+
+            .office-page .office-access {
+
+                padding: 30px;
+
+                gap: 25px;
+
+            }
+
+        }
+
+
+        /* ========================================
+           スマートフォン
+        ======================================== */
+
+        @media screen and (max-width: 600px) {
+
+            .office-page .office-wrapper {
+
+                width: 88%;
+
+            }
+
+
+            /* メインビジュアル */
+
+            .office-page .office-hero {
+
+                padding: 40px 15px 30px;
+
+            }
+
+            .office-page .office-english-title {
+
+                font-size: 45px;
+
+                margin-bottom: 10px;
+
+            }
+
+            .office-page .office-hero h1 {
+
+                font-size: 25px;
+
+                letter-spacing: 0.06em;
+
+            }
+
+            .office-page .office-hero-description {
+
+                font-size: 13px;
+
+            }
+
+            .office-page .office-hero::before {
+
+                width: 230px;
+                height: 170px;
+
+                top: -90px;
+                right: -60px;
+
+            }
+
+            .office-page .office-hero::after {
+
+                width: 220px;
+                height: 150px;
+
+                bottom: -100px;
+                left: -70px;
+
+            }
+
+
+            /* 事務所 */
+
+            .office-page #office {
+
+                padding: 15px 0 35px;
+
+            }
+
+            .office-page .office-main-photo {
+
+                margin-bottom: 20px;
+
+            }
+
+            .office-page .office-main-photo img {
+
+                aspect-ratio: 4 / 3;
+
+                border-radius: 30px 12px 30px 12px;
+
+            }
+
+            .office-page .office-main-photo::before {
+
+                top: 8px;
+                left: -8px;
+
+                border-radius: 30px 12px 30px 12px;
+
+            }
+
+            .office-page .office-main-content {
+
+                grid-template-columns: 1fr;
+
+                gap: 5px;
+
+                padding: 5px 2px;
+
+            }
+
+            .office-page .office-heading {
+
+                gap: 12px;
+
+                margin-bottom: 10px;
+
+            }
+
+            .office-page .office-number {
+
+                font-size: 34px;
+
+            }
+
+            .office-page .office-heading h2 {
+
+                font-size: 24px;
+
+            }
+
+            .office-page .office-heading-line {
+
+                margin: 10px 0 12px;
+
+            }
+
+            .office-page .office-main-description p {
+
+                font-size: 14px;
+
+                line-height: 2.1;
+
+            }
+
+
+            /* 駐車場 */
+
+            .office-page .office-parking {
+
+                gap: 12px;
+
+                padding: 18px;
+
+                margin-top: 18px;
+
+                border-radius: 25px 12px 25px 12px;
+
+            }
+
+            .office-page .office-parking-icon {
+
+                width: 45px;
+                height: 42px;
+
+                font-size: 20px;
+
+            }
+
+            .office-page .office-parking-text h3 {
+
+                font-size: 17px;
+
+            }
+
+            .office-page .office-parking-text p {
+
+                font-size: 13px;
+
+            }
+
+
+            /* 相談スペース */
+
+            .office-page .office-room-section {
+
+                padding-top: 30px;
+
+                margin-top: 30px;
+
+            }
+
+            .office-page .office-room-heading {
+
+                margin-bottom: 25px;
+
+            }
+
+            .office-page .office-room-heading h2 {
+
+                font-size: 23px;
+
+            }
+
+            .office-page .office-room-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+
+            }
+
+            .office-page .office-room-photo {
+
+                margin-bottom: 18px;
+
+            }
+
+            .office-page .office-room-photo img {
+
+                aspect-ratio: 16 / 10;
+
+                border-radius: 25px 12px 25px 12px;
+
+            }
+
+            .office-page .office-room-photo::before {
+
+                top: 8px;
+                left: -8px;
+
+                border-radius: 25px 12px 25px 12px;
+
+            }
+
+            .office-page .office-room-card:nth-child(even)
+            .office-room-photo::before {
+
+                left: 8px;
+
+                border-radius: 12px 25px 12px 25px;
+
+            }
+
+            .office-page .office-room-card:nth-child(even)
+            .office-room-photo img {
+
+                border-radius: 12px 25px 12px 25px;
+
+            }
+
+            .office-page .office-room-content {
+
+                padding: 5px 2px;
+
+            }
+
+            .office-page .office-room-content
+            .office-number {
+
+                font-size: 34px;
+
+            }
+
+            .office-page .office-room-content
+            .office-heading h2 {
+
+                font-size: 23px;
+
+            }
+
+            .office-page .office-room-content p {
+
+                font-size: 14px;
+
+                line-height: 2.1;
+
+            }
+
+            .office-page .office-floor {
+
+                margin-bottom: 10px;
+
+            }
+
+
+            /* アクセス */
+
+            .office-page .office-access {
+
+                grid-template-columns: 1fr;
+
+                gap: 22px;
+
+                padding: 25px 20px;
+
+                margin-top: 30px;
+
+                border-radius: 25px 12px 25px 12px;
+
+            }
+
+            .office-page .office-access-en {
+
+                font-size: 28px;
+
+            }
+
+            .office-page .office-access h2 {
+
+                font-size: 22px;
+
+                margin-bottom: 15px;
+
+            }
+
+            .office-page .office-access-address {
+
+                font-size: 13px;
+
+            }
+
+            .office-page .office-access-phone {
+
+                font-size: 18px;
+
+            }
+
+            .office-page .office-access-btn {
+
+                font-size: 13px;
+
+                padding: 14px 18px;
+
+            }
+
+        }
+
+
+        /* ========================================
+           アニメーション軽減設定
+        ======================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .office-page * {
+
+                transition: none !important;
+
+            }
+
+        }
+
+    </style></head><body><header>
+<a class="logo" href="index.html">
+<img alt="ビィンズのロゴ" src="img/logo.png"/>
+<div class="logo-text">
+<p>ケアプランセンター</p>
+<span>ビィンズ</span>
+</div>
+</a>
+<nav class="pc">
+<ul>
+<li>
+<a aria-current="page" href="office.html">
+                        事務所紹介
+                    </a>
+</li>
+<li>
+<a href="works.html">活動案内</a>
+</li>
+<li>
+<a href="index.html#recruit">採用情報</a>
+</li>
+<li>
+<a href="index.html#company">会社概要</a>
+</li>
+<li>
+<a href="index.html#blog">ブログ</a>
+</li>
+</ul>
+<div class="contact">
+<a href="line.html">
+<i class="fa-regular fa-envelope"></i>
+
+                    お問い合わせ
+
+                </a>
+</div>
+</nav>
+<div class="toggle-btn">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<nav class="sp">
+<ul>
+<li>
+<a aria-current="page" href="office.html">
+                        事務所紹介
+                    </a>
+</li>
+<li>
+<a href="works.html">活動案内</a>
+</li>
+<li>
+<a href="index.html#recruit">採用情報</a>
+</li>
+<li>
+<a href="index.html#company">会社概要</a>
+</li>
+<li>
+<a href="index.html#blog">ブログ</a>
+</li>
+<li>
+<a href="line.html">お問い合わせ</a>
+</li>
+</ul>
+</nav>
+</header><main class="office-page">
+<!-- ========================================
+             メインビジュアル
+        ======================================== -->
+<section class="office-hero">
+<span class="office-english-title">
+
+                Office
+
+            </span>
+<h1>
+
+                事務所紹介
+
+            </h1>
+<div class="office-hero-line"></div>
+<p class="office-hero-description">
+
+                気兼ねなくご相談いただける場所。
+
+            </p>
+</section>
+<!-- ========================================
+             事務所紹介
+        ======================================== -->
+<section id="office">
+<div class="office-wrapper">
+<!-- ========================================
+                     01 事務所
+                ======================================== -->
+<article class="office-main">
+<!-- 事務所外観 -->
+<div class="office-main-photo">
+<img alt="事務所の外観" fetchpriority="high" src="img/office1.jpg"/>
+</div>
+<div class="office-main-content">
+<!-- 見出し -->
+<div>
+<div class="office-heading">
+<span class="office-number">
+
+                                    01
+
+                                </span>
+<div class="office-heading-text">
+<div class="office-subtitle">
+
+                                        OUR OFFICE
+
+                                    </div>
+<h2>
+
+                                        事務所
+
+                                    </h2>
+</div>
+</div>
+<div class="office-heading-line"></div>
+</div>
+<!-- 説明 -->
+<div class="office-main-description">
+<p>
+
+                                住宅街の一角に佇む事務所。<br/>
+
+                                通学路でもあるので、子供達の元気な顔を
+                                見ながら出勤しています。
+
+                            </p>
+<p>
+
+                                白色の社用車は利用者様宅訪問などに
+                                使用しております。
+
+                            </p>
+</div>
+</div>
+<!-- 駐車場のご案内 -->
+<div class="office-parking">
+<div class="office-parking-icon">
+<i aria-hidden="true" class="fa-solid fa-car"></i>
+</div>
+<div class="office-parking-text">
+<h3>
+
+                                駐車場のご案内
+
+                            </h3>
+<p>
+
+                                事務所の横に駐車場もございます。
+                                お越しの際はこちらをご利用ください。
+
+                            </p>
+</div>
+</div>
+</article>
+<!-- ========================================
+                     相談スペース
+                ======================================== -->
+<section class="office-room-section">
+<div class="office-room-heading">
+<span class="office-room-en">
+
+                            CONSULTATION SPACE
+
+                        </span>
+<h2>
+
+                            ご相談いただけるスペース
+
+                        </h2>
+</div>
+<div class="office-room-grid">
+<!-- ========================================
+                             02 2階相談室
+                        ======================================== -->
+<article class="office-room-card">
+<div class="office-room-photo">
+<img alt="2階相談室" loading="lazy" src="img/office2.jpg"/>
+</div>
+<div class="office-room-content">
+<span class="office-floor">
+<i aria-hidden="true" class="fa-solid fa-door-open"></i>
+
+                                    2F
+
+                                </span>
+<div class="office-heading">
+<span class="office-number">
+
+                                        02
+
+                                    </span>
+<div class="office-heading-text">
+<div class="office-subtitle">
+
+                                            CONSULTATION ROOM
+
+                                        </div>
+<h2>
+
+                                            2階相談室
+
+                                        </h2>
+</div>
+</div>
+<div class="office-heading-line"></div>
+<p>
+
+                                    ビィンズに直接ご相談にいらっしゃる場合は、
+                                    プライバシーを守りながらお話しできる
+                                    相談室があります。
+
+                                </p>
+<p>
+
+                                    周りを気にせず、
+                                    気兼ねなく相談ができます。
+
+                                </p>
+</div>
+</article>
+<!-- ========================================
+                             03 相談コーナー
+                        ======================================== -->
+<article class="office-room-card">
+<div class="office-room-photo">
+<img alt="1階相談コーナー" loading="lazy" src="img/office3.jpg"/>
+</div>
+<div class="office-room-content">
+<span class="office-floor">
+<i aria-hidden="true" class="fa-solid fa-chair"></i>
+
+                                    1F
+
+                                </span>
+<div class="office-heading">
+<span class="office-number">
+
+                                        03
+
+                                    </span>
+<div class="office-heading-text">
+<div class="office-subtitle">
+
+                                            CONSULTATION SPACE
+
+                                        </div>
+<h2>
+
+                                            相談コーナー
+
+                                        </h2>
+</div>
+</div>
+<div class="office-heading-line"></div>
+<p>
+
+                                    ちょっとした相談や御用は、
+                                    1階のこちらのコーナーで承ります。
+
+                                </p>
+<p>
+
+                                    どうぞお気軽にお立ち寄りください。
+
+                                </p>
+</div>
+</article>
+</div>
+</section>
+<!-- ========================================
+                     アクセス
+                ======================================== -->
+<section class="office-access">
+<div class="office-access-content">
+<span class="office-access-en">
+
+                            Access
+
+                        </span>
+<h2>
+
+                            事務所へのアクセス
+
+                        </h2>
+<div class="office-access-address">
+<i aria-hidden="true" class="fa-solid fa-location-dot"></i>
+<p>
+
+                                〒480-0202<br/>
+
+                                愛知県西春日井郡豊山町<br/>
+
+                                大字豊場字伊勢山366番地
+
+                            </p>
+</div>
+<div class="office-access-phone">
+<i aria-hidden="true" class="fa-solid fa-phone"></i>
+<a href="tel:0568975756">
+
+                                0568-97-5756
+
+                            </a>
+</div>
+</div>
+<div class="office-access-buttons">
+<!-- Googleマップ -->
+<a class="office-access-btn office-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=愛知県西春日井郡豊山町大字豊場字伊勢山366番地" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fa-solid fa-map-location-dot"></i>
+<span>
+
+                                Googleマップで見る
+
+                            </span>
+<i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i>
+</a>
+<!-- お問い合わせ -->
+<a class="office-access-btn" href="line.html">
+<i aria-hidden="true" class="fa-regular fa-envelope"></i>
+<span>
+
+                                お問い合わせ
+
+                            </span>
+<i aria-hidden="true" class="fa-solid fa-chevron-right"></i>
+</a>
+</div>
+</section>
+</div>
+</section>
+</main><footer>
+<div class="wrapper">
+<div class="footer-container">
+<div class="footer-brand">
+<a class="logo" href="index.html">
+<img alt="ビィンズのロゴ" src="img/logo.png"/>
+<div class="logo-text">
+<p>ケアプランセンター</p>
+<span>ビィンズ</span>
+</div>
+</a>
+<p class="footer-message">
+
+                        すべての人に<br/>
+
+                        やさしさとゆたかさを。
+
+                    </p>
+</div>
+<div class="address">
+<p>
+<i class="fa-solid fa-location-dot"></i>
+
+                        〒480-0202<br/>
+
+                        愛知県西春日井郡豊山町<br/>
+
+                        大字豊場字伊勢山366番地
+
+                    </p>
+<p>
+<i class="fa-solid fa-phone"></i>
+<a href="tel:0568975756">
+
+                            0568-97-5756
+
+                        </a>
+</p>
+<p>
+<i class="fa-solid fa-fax"></i>
+
+                        0568-97-4142
+
+                    </p>
+<p>
+<i class="fa-regular fa-envelope"></i>
+<a href="mailto:2525beans@mediacat.ne.jp">
+
+                            2525beans@mediacat.ne.jp
+
+                        </a>
+</p>
+</div>
+<div class="footer-contact">
+<a class="footer-contact-btn" href="line.html">
+<i class="fa-regular fa-envelope"></i>
+<span>
+
+                            お問い合わせ<br/>
+<small>
+
+                                お電話・メール・LINE
+
+                            </small>
+</span>
+<i class="fa-solid fa-chevron-right"></i>
+</a>
+</div>
+</div>
+<nav class="footer-nav">
+<a aria-current="page" href="office.html">
+                    事務所紹介
+                </a>
+<a href="works.html">
+                    活動案内
+                </a>
+<a href="index.html#recruit">
+                    採用情報
+                </a>
+<a href="index.html#company">
+                    会社概要
+                </a>
+<a href="index.html#blog">
+                    ブログ
+                </a>
+</nav>
+<div class="copyright">
+<small>
+
+                    © 合同会社 ビィンズ All rights reserved.
+
+                </small>
+</div>
+</div>
+</footer><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script><script src="js/main.js"></script></body></html>

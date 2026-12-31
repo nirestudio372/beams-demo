@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>ケアマネジャーの業務と役割｜ケアプランセンター ビィンズ</title><link href="img/favicon.ico" rel="icon"/><link href="https://unpkg.com/ress/dist/ress.min.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;family=Noto+Serif+JP:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="css/style.css" rel="stylesheet"/><link href="css/responsive.css" rel="stylesheet"/><style>.management-page { 
+            --main-color: #5AB2AA;
+            --dark-green: #36736D;
+            --light-green: #E8F3EF;
+            --background: #F8F5EE;
+            --beige: #F0ECE3;
+            --white: #FFFFFF;
+            --text-color: #34453D;
+            --border-color: #DCE3D9;
+            --brown: #94775F;
+            --olive: #9DAF72;
+         }
+.management-page * { 
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+         }
+.management-page { 
+            background-color: var(--background);
+            color: var(--text-color);
+            font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+            font-size: 15px;
+            line-height: 1.85;
+            letter-spacing: 0.02em;
+            overflow-wrap: anywhere;
+         }
+.management-page a { 
+            color: inherit;
+            text-decoration: none;
+         }
+.management-page a:focus-visible { 
+            outline: 2px solid var(--dark-green);
+            outline-offset: 4px;
+         }
+.management-page li { 
+            list-style: none;
+         }
+.management-page .wrapper { 
+            width: 92%;
+            max-width: 1100px;
+            margin: 0 auto;
+         }
+.management-page .hero { 
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            text-align: center;
+            padding: 40px 25px 30px;
+            background-color: var(--background);
+         }
+.management-page .hero::before { 
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 300px;
+            top: -170px;
+            right: -100px;
+            background-color: #DFEBE1;
+            border-radius: 45% 55% 60% 40%;
+            transform: rotate(-20deg);
+            z-index: -1;
+         }
+.management-page .hero::after { 
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 260px;
+            bottom: -180px;
+            left: -100px;
+            background-color: #EAE4D6;
+            border-radius: 55% 45% 40% 60%;
+            transform: rotate(20deg);
+            z-index: -1;
+         }
+.management-page .hero-en { 
+            color: var(--dark-green);
+            font-family: Georgia, serif;
+            font-size: 11px;
+            letter-spacing: 0.25em;
+            margin-bottom: 10px;
+         }
+.management-page .hero h1 { 
+            font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+            font-size: clamp(26px, 3vw, 38px);
+            font-weight: 500;
+            line-height: 1.6;
+            letter-spacing: 0.06em;
+            margin-bottom: 15px;
+         }
+.management-page .hero h1 span { 
+            color: var(--dark-green);
+         }
+.management-page .hero h1 br { 
+            display: none;
+         }
+.management-page .hero-line { 
+            width: 45px;
+            height: 2px;
+            background-color: var(--olive);
+            margin: 0 auto 15px;
+         }
+.management-page .hero-description { 
+            max-width: 850px;
+            margin: 0 auto;
+            font-size: 14px;
+            line-height: 1.9;
+         }
+.management-page .toc { 
+            margin: 15px auto 5px;
+            padding: 10px 15px;
+            background: transparent;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+         }
+.management-page .toc-title { 
+            font-family: "Yu Mincho", serif;
+            color: var(--dark-green);
+            font-size: 14px;
+            font-weight: 500;
+            text-align: center;
+            letter-spacing: 0.15em;
+            margin-bottom: 5px;
+         }
+.management-page .toc ul { 
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px 10px;
+         }
+.management-page .toc a { 
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 6px 10px;
+            font-size: 12px;
+            border-radius: 20px;
+            transition: background-color 0.3s;
+         }
+.management-page .toc a::after { 
+            content: "↓";
+            color: var(--dark-green);
+            font-size: 12px;
+         }
+.management-page .toc a:hover { 
+            background-color: var(--light-green);
+         }
+.management-page .section { 
+            padding: 25px 0;
+            scroll-margin-top: 20px;
+         }
+.management-page .section-en { 
+            font-family: Georgia, serif;
+            font-size: 10px;
+            color: var(--dark-green);
+            letter-spacing: 0.15em;
+            text-align: left;
+            padding-left: 16px;
+            margin-bottom: 4px;
+         }
+.management-page .section-title { 
+            position: relative;
+            font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+            font-size: 24px;
+            font-weight: 500;
+            color: var(--dark-green);
+            text-align: left;
+            line-height: 1.6;
+            letter-spacing: 0.08em;
+            padding-left: 16px;
+            margin-bottom: 18px;
+         }
+.management-page .section-title::before { 
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 4px;
+            bottom: 4px;
+            width: 4px;
+            background-color: var(--main-color);
+            border-radius: 10px;
+         }
+.management-page .section-description { 
+            text-align: left;
+            font-size: 14px;
+            margin-bottom: 15px;
+            line-height: 1.9;
+         }
+.management-page .intro { 
+            background-color: var(--light-green);
+            padding: 22px 30px;
+            border-radius: 30px 15px 30px 15px;
+            text-align: left;
+            line-height: 2;
+         }
+.management-page .intro strong { 
+            color: var(--dark-green);
+            font-weight: 600;
+            background: linear-gradient(
+                transparent 70%,
+                #D1DFC0 70%
+            );
+         }
+.management-page .card-grid { 
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 35px;
+            row-gap: 18px;
+         }
+.management-page .card { 
+            background: transparent;
+            border-bottom: 1px solid var(--border-color);
+            padding: 10px 8px 20px;
+            min-width: 0;
+         }
+.management-page .card-heading { 
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--dark-green);
+            font-family: "Yu Mincho", serif;
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 12px;
+         }
+.management-page .number { 
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 40px;
+            flex-shrink: 0;
+            background-color: var(--light-green);
+            color: var(--dark-green);
+            border-radius: 45% 55% 60% 40%;
+            font-family: Georgia, serif;
+            font-size: 22px;
+            transform: rotate(-5deg);
+         }
+.management-page .card p { 
+            font-size: 14px;
+            line-height: 1.95;
+            margin-bottom: 8px;
+         }
+.management-page .card p:last-child { 
+            margin-bottom: 0;
+         }
+.management-page #limitations { 
+            background-color: var(--beige);
+            padding: 25px;
+            border-radius: 30px 15px 30px 15px;
+            margin: 15px 0;
+         }
+.management-page #limitations .section-title { 
+            color: #795D46;
+         }
+.management-page #limitations .section-en { 
+            color: #795D46;
+         }
+.management-page #limitations .section-title::before { 
+            background-color: var(--brown);
+         }
+.management-page .warning-grid { 
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+         }
+.management-page .warning-card { 
+            display: flex;
+            flex-direction: column;
+            background: transparent;
+            padding: 5px 0;
+            min-width: 0;
+         }
+.management-page .warning-card + .warning-card { 
+            border-left: 1px solid #D8CCBC;
+            padding-left: 20px;
+         }
+.management-page .warning-card h3 { 
+            color: #795D46;
+            font-family: "Yu Mincho", serif;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin-bottom: 12px;
+         }
+.management-page .warning-card p { 
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 12px;
+         }
+.management-page .advice { 
+            background-color: rgba(255, 255, 255, 0.65);
+            color: #6B5745;
+            padding: 14px;
+            border-radius: 12px;
+            font-size: 13px;
+            line-height: 1.85;
+            margin-top: auto;
+         }
+.management-page .advice-title { 
+            display: block;
+            color: #795D46;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 0.08em;
+            margin-bottom: 6px;
+         }
+.management-page .advice-title::before { 
+            content: "→ ";
+         }
+.management-page #outside .section-title { 
+            color: #795D46;
+         }
+.management-page #outside .section-en { 
+            color: #795D46;
+         }
+.management-page #outside .section-title::before { 
+            background-color: var(--brown);
+         }
+.management-page .not-work { 
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 8px 15px;
+            margin-top: 10px;
+         }
+.management-page .not-work li { 
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            background: transparent;
+            padding: 6px 0;
+            font-size: 13px;
+            line-height: 1.7;
+         }
+.management-page .not-work li::before { 
+            content: "";
+            width: 7px;
+            height: 7px;
+            flex-shrink: 0;
+            background-color: var(--brown);
+            border-radius: 50%;
+            margin-top: 8px;
+         }
+.management-page .highlight { 
+            background-color: var(--beige);
+            border-radius: 15px;
+            padding: 18px 22px;
+            margin-top: 15px;
+            font-size: 14px;
+            line-height: 1.9;
+         }
+.management-page .highlight p + p { 
+            margin-top: 8px;
+         }
+.management-page .highlight strong { 
+            color: #795D46;
+         }
+.management-page .notice { 
+            background-color: var(--light-green);
+            border-radius: 30px 15px 30px 15px;
+            padding: 22px 30px;
+            text-align: left;
+            line-height: 2;
+         }
+.management-page .notice p + p { 
+            margin-top: 8px;
+         }
+.management-page .notice strong { 
+            color: var(--dark-green);
+         }
+.management-page .small { 
+            color: #68776D;
+            font-size: 11px !important;
+            line-height: 1.8;
+            margin-top: 8px;
+         }
+.management-page .source { 
+            border-top: 1px solid var(--border-color);
+            padding: 15px 0 25px;
+            text-align: center;
+            color: #68776D;
+            font-size: 11px;
+            line-height: 1.8;
+         }
+@media screen and (max-width: 900px) {.management-page .card-grid { 
+                column-gap: 20px;
+             }
+.management-page .warning-grid { 
+                grid-template-columns: 1fr;
+                gap: 15px;
+             }
+.management-page .warning-card + .warning-card { 
+                border-left: none;
+                border-top: 1px solid #D8CCBC;
+                padding: 18px 0 0;
+             }
+.management-page .not-work { 
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+             }}
+@media screen and (max-width: 600px) {.management-page .wrapper { 
+                width: 92%;
+             }
+.management-page .hero { 
+                padding: 30px 18px;
+             }
+.management-page .hero h1 { 
+                font-size: 27px;
+                letter-spacing: 0.06em;
+             }
+.management-page .hero h1 br { 
+                display: initial;
+             }
+.management-page .hero-description { 
+                font-size: 14px;
+                line-height: 1.9;
+             }
+.management-page .hero::before { 
+                width: 240px;
+                height: 180px;
+                top: -100px;
+                right: -70px;
+             }
+.management-page .hero::after { 
+                width: 220px;
+                height: 160px;
+                bottom: -100px;
+                left: -70px;
+             }
+.management-page .toc { 
+                padding: 10px 0;
+             }
+.management-page .toc ul { 
+                gap: 3px 8px;
+             }
+.management-page .toc a { 
+                font-size: 12px;
+                padding: 5px 8px;
+             }
+.management-page .section { 
+                padding: 22px 0;
+             }
+.management-page .section-title { 
+                font-size: 21px;
+                margin-bottom: 15px;
+             }
+.management-page .card-grid { 
+                grid-template-columns: 1fr;
+                gap: 10px;
+             }
+.management-page .card { 
+                padding: 10px 3px 18px;
+             }
+.management-page .card-heading { 
+                font-size: 19px;
+             }
+.management-page .card p { 
+                font-size: 14px;
+                line-height: 1.95;
+             }
+.management-page .number { 
+                width: 38px;
+                height: 35px;
+                font-size: 19px;
+             }
+.management-page .intro, .management-page .notice { 
+                padding: 20px;
+             }
+.management-page #limitations { 
+                padding: 20px;
+                border-radius: 20px;
+             }
+.management-page .warning-card h3 { 
+                font-size: 18px;
+             }
+.management-page .not-work li { 
+                font-size: 12px;
+                align-items: flex-start;
+             }
+.management-page .not-work li::before { 
+                margin-top: 7px;
+             }
+.management-page .highlight { 
+                padding: 18px;
+             }}
+@media (prefers-reduced-motion: reduce) {.management-page * { 
+                transition: none !important;
+             }}
+.management-page .section {scroll-margin-top: 120px;} </style></head><body><header>
+<a class="logo" href="index.html">
+<img alt="ビィンズのロゴ" src="img/logo.png"/>
+<div class="logo-text">
+<p>ケアプランセンター</p>
+<span>ビィンズ</span>
+</div>
+</a>
+<nav class="pc">
+<ul>
+<li>
+<a href="office.html">
+                        事務所紹介
+                    </a>
+</li>
+<li>
+<a href="works.html">活動案内</a>
+</li>
+<li>
+<a href="index.html#recruit">採用情報</a>
+</li>
+<li>
+<a href="index.html#company">会社概要</a>
+</li>
+<li>
+<a href="index.html#blog">ブログ</a>
+</li>
+</ul>
+<div class="contact">
+<a href="line.html">
+<i class="fa-regular fa-envelope"></i>
+
+                    お問い合わせ
+
+                </a>
+</div>
+</nav>
+<div class="toggle-btn">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<nav class="sp">
+<ul>
+<li>
+<a href="office.html">
+                        事務所紹介
+                    </a>
+</li>
+<li>
+<a href="works.html">活動案内</a>
+</li>
+<li>
+<a href="index.html#recruit">採用情報</a>
+</li>
+<li>
+<a href="index.html#company">会社概要</a>
+</li>
+<li>
+<a href="index.html#blog">ブログ</a>
+</li>
+<li>
+<a href="line.html">お問い合わせ</a>
+</li>
+</ul>
+</nav>
+</header><main class="management-page">
+<!-- ========================================
+             メインビジュアル
+        ======================================== -->
+<section class="hero">
+<p class="hero-en">
+                CARE MANAGEMENT
+            </p>
+<h1>
+                ケアマネジャーの<br/>
+<span>業務と役割</span>
+</h1>
+<div class="hero-line"></div>
+<p class="hero-description">
+                介護を必要とする方が、できる限り自立した生活を
+                送ることができるよう、適切にサービスを受けるための
+                支援をすることがケアマネジャーの役割です。
+            </p>
+</section>
+<div class="wrapper">
+<!-- ========================================
+                 目次
+            ======================================== -->
+<nav aria-label="目次" class="toc">
+<h2 class="toc-title">目次</h2>
+<ul>
+<li>
+<a href="#about">
+                            ケアマネジャーとは
+                        </a>
+</li>
+<li>
+<a href="#services">
+                            ケアマネジャーの業務内容
+                        </a>
+</li>
+<li>
+<a href="#limitations">
+                            介護保険制度上できないこと
+                        </a>
+</li>
+<li>
+<a href="#outside">
+                            本来の業務ではないこと
+                        </a>
+</li>
+<li>
+<a href="#support">
+                            その他の支援
+                        </a>
+</li>
+</ul>
+</nav>
+<!-- ========================================
+                 ケアマネジャーとは
+            ======================================== -->
+<section class="section" id="about">
+<p class="section-en">ABOUT</p>
+<h2 class="section-title">
+                    ケアマネジャーとは？
+                </h2>
+<div class="intro">
+<p>
+                        ケアマネジャー（介護支援専門員）は、
+                        介護保険制度に基づき、介護を必要とする方が、
+                        できる限り自立した生活を送ることができるよう、
+                        <strong>
+                            適切にサービスを受けるための支援
+                        </strong>
+                        を行います。
+                    </p>
+</div>
+</section>
+<!-- ========================================
+                 ケアマネジャーの業務内容
+            ======================================== -->
+<section class="section" id="services">
+<p class="section-en">OUR SERVICES</p>
+<h2 class="section-title">
+                    ケアマネジャーの業務内容
+                </h2>
+<div class="card-grid">
+<!-- 01 ケアプランの作成 -->
+<article class="card">
+<h3 class="card-heading">
+<span class="number">1</span>
+
+                            ケアプランの作成
+
+                        </h3>
+<p>
+                            ケアプラン（居宅サービス計画）とは、
+                            要介護認定を受けたご本人の体調や生活環境に合わせて、
+                            どのような種類の介護保険サービスを、
+                            どの程度利用するかを計画したものです。
+                        </p>
+<p>
+                            ご本人やご家族から、困っていることや、
+                            どんな暮らしがしたいかを聞きとり、
+                            適切な支援やサービスを受けられるように
+                            ケアプランを作成します。
+                        </p>
+</article>
+<!-- 02 定期的な訪問 -->
+<article class="card">
+<h3 class="card-heading">
+<span class="number">2</span>
+
+                            定期的な訪問
+
+                        </h3>
+<p>
+                            生活の様子や体調などを確認するため、
+                            定期的にご本人宅を訪問します。
+                        </p>
+<p>
+                            必要に応じてケアプランの見直しを行います。
+                        </p>
+</article>
+<!-- 03 介護保険サービスの提案 -->
+<article class="card">
+<h3 class="card-heading">
+<span class="number">3</span>
+
+                            介護保険サービスの提案
+
+                        </h3>
+<p>
+                            ご本人の状況や意向をふまえた
+                            介護保険サービスの情報を提供します。
+                        </p>
+<p>
+                            ケアマネジャーは、基本的に居宅サービスの
+                            利用支援を行いますが、ご本人が施設への入所等を
+                            検討している場合は、施設入所について
+                            相談を受けます。
+                        </p>
+</article>
+<!-- 04 サービス事業者等との連絡調整 -->
+<article class="card">
+<h3 class="card-heading">
+<span class="number">4</span>
+
+                            サービス事業者等との連絡調整
+
+                        </h3>
+<p>
+                            ケアマネジャーは、自治体やサービスを提供する
+                            事業者とご本人の間に入って、
+                            連絡や調整を行います。
+                        </p>
+<p>
+                            入院した場合には、医療機関とも連携して、
+                            退院後に必要となるサービスの調整を行います。
+                        </p>
+</article>
+<!-- 05 サービス担当者会議の開催 -->
+<article class="card">
+<h3 class="card-heading">
+<span class="number">5</span>
+
+                            サービス担当者会議の開催
+
+                        </h3>
+<p>
+                            サービス担当者会議は、ご本人・ご家族のほか、
+                            ケアに関わる専門職が集まる会議です。
+                        </p>
+<p>
+                            ご本人の支援について、目標や役割分担などを
+                            検討し、共有します。
+                        </p>
+<p>
+                            ケアマネジャーは、関係者の招集や、
+                            会議の司会・進行などを行います。
+                        </p>
+</article>
+<!-- 06 給付管理業務 -->
+<article class="card">
+<h3 class="card-heading">
+<span class="number">6</span>
+
+                            給付管理業務
+
+                        </h3>
+<p>
+                            介護保険サービスを利用した際の
+                            介護給付費の管理を行います。
+                        </p>
+<p>
+                            毎月、ご本人のサービス利用状況を確認し、
+                            給付に必要な書類の作成や提出などの
+                            事務手続きを行います。
+                        </p>
+<p class="small">
+                            ※介護給付費とは、サービス事業者に
+                            支払われる費用のことです。
+                        </p>
+</article>
+</div>
+</section>
+<!-- ========================================
+                 介護保険制度上できないこと
+            ======================================== -->
+<section class="section" id="limitations">
+<p class="section-en">
+                    IMPORTANT INFORMATION
+                </p>
+<h2 class="section-title">
+                    介護保険制度上できないこと
+                </h2>
+<p class="section-description">
+                    ケアマネジャーには、介護保険制度上、
+                    対応できないことがあります。
+                </p>
+<div class="warning-grid">
+<!-- 金銭管理 -->
+<article class="warning-card">
+<h3>
+                            金銭管理をしてほしい
+                        </h3>
+<p>
+                            ケアマネジャーは、サービス利用の調整のため、
+                            ご本人の年金などの収入や生活上の支出を
+                            把握することで、どの程度介護保険サービス等が
+                            利用できるかお聞きすることはあります。
+                        </p>
+<p>
+                            しかし、お金の預かりや管理はできません。
+                        </p>
+<div class="advice">
+<span class="advice-title">
+                                こんなときは
+                            </span>
+
+                            ご本人が自分で金銭管理ができない時には、
+                            成年後見制度や日常生活自立支援事業を
+                            活用しましょう。
+
+                        </div>
+</article>
+<!-- 病院への送迎 -->
+<article class="warning-card">
+<h3>
+                            病院に連れていってほしい
+                        </h3>
+<p>
+                            ケアマネジャーは、医療機関と連携しながら
+                            サービス調整を行いますが、
+                            ご本人・ご家族の通院の送迎や
+                            付き添いはできません。
+                        </p>
+<div class="advice">
+<span class="advice-title">
+                                こんなときは
+                            </span>
+
+                            通院の介助が必要な時は、
+                            訪問介護による通院等乗降介助や
+                            有償サービスなどを利用しましょう。
+
+                        </div>
+</article>
+<!-- 保証人 -->
+<article class="warning-card">
+<h3>
+                            保証人になってほしい
+                        </h3>
+<p>
+                            ケアマネジャーは、金銭貸借の連帯保証人や
+                            入院時の身元保証人になることはできません。
+                        </p>
+<div class="advice">
+<span class="advice-title">
+                                こんなときは
+                            </span>
+
+                            病院や行政機関に相談しましょう。
+
+                        </div>
+</article>
+</div>
+</section>
+<!-- ========================================
+                 本来の業務ではないこと
+            ======================================== -->
+<section class="section" id="outside">
+<p class="section-en">
+                    SCOPE OF WORK
+                </p>
+<h2 class="section-title">
+                    本来の業務ではないこと
+                </h2>
+<p class="section-description">
+                    以下のような対応も、ケアマネジャーの
+                    本来の業務ではありません。
+                </p>
+<ul class="not-work">
+<li>
+                        携帯電話の操作や手続き
+                    </li>
+<li>
+                        日常的な安否確認
+                    </li>
+<li>
+                        買物・掃除等の家事
+                    </li>
+<li>
+                        害虫・ネズミの駆除
+                    </li>
+<li>
+                        庭の草刈り・草むしり
+                    </li>
+<li>
+                        税金などの手続きや支払い
+                    </li>
+<li>
+                        家屋の修理
+                    </li>
+<li>
+                        救急車への同乗
+                    </li>
+</ul>
+<p class="small">
+                    ※上記は一例です。
+                </p>
+<div class="highlight">
+<p>
+                        ケアマネジャーの業務は、
+                        <strong>
+                            介護保険サービスを利用できるように
+                            サポートすること
+                        </strong>
+                        です。
+                    </p>
+<p>
+                        ケアマネジャーが本来の業務ではないことを
+                        することで、
+                        利用者間での公平性を保つことが
+                        できなくなります。
+                    </p>
+</div>
+</section>
+<!-- ========================================
+                 その他の支援
+            ======================================== -->
+<section class="section" id="support">
+<p class="section-en">
+                    OTHER SUPPORT
+                </p>
+<h2 class="section-title">
+                    その他の支援
+                </h2>
+<div class="notice">
+<p>
+                        そのほか、ご本人・ご家族、関係者と相談しながら、
+                        <strong>
+                            ご本人が自分らしく生活するために
+                            必要と判断される支援
+                        </strong>
+                        を行います。
+                    </p>
+<p>
+                        必要に応じて、適した専門機関におつなぎします。
+                    </p>
+<p class="small">
+                        ※支援の内容は、介護保険制度に基づきます。
+                    </p>
+</div>
+</section>
+</div>
+</main><footer>
+<div class="wrapper">
+<div class="footer-container">
+<div class="footer-brand">
+<a class="logo" href="index.html">
+<img alt="ビィンズのロゴ" src="img/logo.png"/>
+<div class="logo-text">
+<p>ケアプランセンター</p>
+<span>ビィンズ</span>
+</div>
+</a>
+<p class="footer-message">
+
+                        すべての人に<br/>
+
+                        やさしさとゆたかさを。
+
+                    </p>
+</div>
+<div class="address">
+<p>
+<i class="fa-solid fa-location-dot"></i>
+
+                        〒480-0202<br/>
+
+                        愛知県西春日井郡豊山町<br/>
+
+                        大字豊場字伊勢山366番地
+
+                    </p>
+<p>
+<i class="fa-solid fa-phone"></i>
+<a href="tel:0568975756">
+
+                            0568-97-5756
+
+                        </a>
+</p>
+<p>
+<i class="fa-solid fa-fax"></i>
+
+                        0568-97-4142
+
+                    </p>
+<p>
+<i class="fa-regular fa-envelope"></i>
+<a href="mailto:2525beans@mediacat.ne.jp">
+
+                            2525beans@mediacat.ne.jp
+
+                        </a>
+</p>
+</div>
+<div class="footer-contact">
+<a class="footer-contact-btn" href="line.html">
+<i class="fa-regular fa-envelope"></i>
+<span>
+
+                            お問い合わせ<br/>
+<small>
+
+                                お電話・メール・LINE
+
+                            </small>
+</span>
+<i class="fa-solid fa-chevron-right"></i>
+</a>
+</div>
+</div>
+<nav class="footer-nav">
+<a href="office.html">
+                    事務所紹介
+                </a>
+<a href="works.html">
+                    活動案内
+                </a>
+<a href="index.html#recruit">
+                    採用情報
+                </a>
+<a href="index.html#company">
+                    会社概要
+                </a>
+<a href="index.html#blog">
+                    ブログ
+                </a>
+</nav>
+<div class="copyright">
+<small>
+
+                    © 合同会社 ビィンズ All rights reserved.
+
+                </small>
+</div>
+</div>
+</footer><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script><script src="js/main.js"></script></body></html>
