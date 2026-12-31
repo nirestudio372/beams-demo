@@ -1,0 +1,833 @@
+
+@charset "utf-8";
+
+/* ========================================
+   小型PC・タブレット
+======================================== */
+
+@media screen and (max-width: 1100px) {
+
+    header {
+        padding: 0 3%;
+    }
+
+    .pc {
+        gap: 18px;
+    }
+
+    .pc ul {
+        gap: 15px;
+    }
+
+    .pc li a {
+        font-size: 12px;
+    }
+
+    .contact a {
+        font-size: 12px;
+        padding: 9px 15px;
+    }
+
+    .wrapper {
+        width: 90%;
+    }
+
+    .strength-item {
+        padding: 15px 20px;
+    }
+
+    .strength-item h3 {
+        font-size: 18px;
+    }
+
+    .topic-container {
+        padding: 35px;
+        gap: 25px;
+    }
+
+    .topic-text h2 {
+        font-size: 25px;
+    }
+
+    .topic-contact {
+        padding-left: 25px;
+    }
+
+    .guide-text {
+        padding: 20px;
+    }
+
+    .guide-text h2 {
+        font-size: 22px;
+    }
+
+    .recruit-text {
+        padding: 35px;
+    }
+
+    .company-container {
+        gap: 25px;
+    }
+
+    .footer-container {
+        gap: 20px;
+    }
+
+    .footer-contact-btn {
+        padding: 15px;
+        gap: 8px;
+    }
+}
+
+
+/* ========================================
+   タブレット・スマートフォン
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    html {
+        scroll-padding-top: 75px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    header {
+        height: 70px;
+        padding: 0 5%;
+    }
+
+    main {
+        padding-top: 70px;
+    }
+
+    .wrapper {
+        width: 90%;
+    }
+
+    /* ヘッダー */
+
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .logo-text p {
+        font-size: 11px;
+    }
+
+    .logo-text span {
+        font-size: 22px;
+    }
+
+    .pc {
+        display: none;
+    }
+
+    /* JavaScriptに依存しない横スクロール式メニュー */
+
+    .toggle-btn {
+        display: none;
+    }
+
+    .sp {
+        display: block;
+        position: absolute;
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+
+        background-color: var(--white);
+        color: var(--primary-dark);
+
+        overflow-x: auto;
+        scrollbar-width: none;
+
+        border-bottom: 1px solid var(--border);
+    }
+
+    .sp::-webkit-scrollbar {
+        display: none;
+    }
+
+    .sp ul {
+        display: flex;
+        align-items: center;
+        width: max-content;
+        min-width: 100%;
+        justify-content: center;
+        padding: 0 15px;
+    }
+
+    .sp li a {
+        display: block;
+        padding: 13px 12px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    main {
+        padding-top: 119px;
+    }
+
+    html {
+        scroll-padding-top: 135px;
+    }
+
+    /* 共通見出し */
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    /* メインビジュアル */
+
+    .mv {
+        height: 480px;
+    }
+
+    .mv-title h1 {
+        font-size: 42px;
+    }
+
+    .mv-description {
+        font-size: 16px;
+    }
+
+    /* 私たちの強み */
+
+    .strength {
+        padding: 65px 0;
+    }
+
+    .strength-item {
+        padding: 10px 15px;
+    }
+
+    .strength-icon {
+        font-size: 35px;
+    }
+
+    .strength-item h3 {
+        font-size: 17px;
+    }
+
+    .strength-item > p {
+        font-size: 13px;
+    }
+
+    /* お問い合わせ */
+
+    .topic-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .topic-contact {
+        border-left: none;
+        border-top: 1px solid #B8C8BE;
+        padding: 25px 0 0;
+        align-items: center;
+    }
+
+    /* 案内カード */
+
+    .guide-container {
+        gap: 20px;
+    }
+
+    .guide-card {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-img {
+        min-height: 0;
+    }
+
+    .guide-img img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .guide-text {
+        padding: 25px;
+    }
+
+    /* 事務所紹介 */
+
+    #office,
+    #works,
+    #company {
+        padding: 65px 0;
+    }
+
+    .office-container {
+        gap: 45px;
+    }
+
+    .item {
+        gap: 4%;
+    }
+
+    .item-img {
+        width: 48%;
+    }
+
+    .item-text {
+        width: 48%;
+    }
+
+    .item-title {
+        font-size: 24px;
+    }
+
+    .item-text p {
+        font-size: 14px;
+    }
+
+    /* 活動案内 */
+
+    .works-container {
+        gap: 20px;
+    }
+
+    .works-text {
+        padding: 25px;
+    }
+
+    .works-text h3 {
+        font-size: 21px;
+    }
+
+    /* 感染症対策 */
+
+    .infection-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px;
+    }
+
+    /* 採用情報 */
+
+    .recruit-container {
+        grid-template-columns: 1fr;
+    }
+
+    .recruit-img img {
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+    }
+
+    .recruit-text {
+        padding: 40px;
+    }
+
+    /* 会社概要 */
+
+    .company-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .map {
+        height: 350px;
+    }
+
+    /* ブログ */
+
+    .blog-container {
+        gap: 35px;
+        padding: 35px;
+    }
+
+    /* フッター */
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-contact {
+        grid-column: 1 / -1;
+    }
+
+    .footer-contact-btn {
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    /* 採用情報ページ */
+
+    .recruit-info {
+        flex-direction: column;
+        gap: 25px;
+        padding: 45px 0;
+    }
+}
+
+
+/* ========================================
+   スマートフォン
+======================================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .wrapper {
+        width: 90%;
+    }
+
+    /* 共通見出し */
+
+    .english-title {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+        letter-spacing: 0.05em;
+    }
+
+    .section-heading h2::after {
+        margin: 15px auto;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .btn,
+    a.btn-flat {
+        padding: 12px 24px;
+        font-size: 13px;
+        gap: 15px;
+    }
+
+    /* メインビジュアル */
+
+    .mv {
+        height: 440px;
+    }
+
+    .mv-pc {
+        display: none;
+    }
+
+    .mv-sp {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .mv-sp img {
+        object-position: center;
+    }
+
+    .mv::after {
+        background-color: rgba(250, 248, 243, 0.5);
+    }
+
+    .mv-title {
+        width: 94%;
+    }
+
+    .mv-subtitle {
+        font-size: 10px;
+        letter-spacing: 0.2em;
+        margin-bottom: 20px;
+    }
+
+    .mv-title h1 {
+        font-size: clamp(25px, 6.8vw, 36px);
+        letter-spacing: 0.04em;
+        line-height: 1.8;
+    }
+
+    .mv-line {
+        width: 85px;
+        height: 2px;
+        margin: 20px auto;
+    }
+
+    .mv-description {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    /* 私たちの強み */
+
+    .strength {
+        padding: 50px 0;
+    }
+
+    .strength-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .strength-item {
+        background-color: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 25px;
+    }
+
+    .strength-item + .strength-item {
+        border-left: 1px solid var(--border);
+    }
+
+    .strength-icon {
+        font-size: 36px;
+        margin-bottom: 5px;
+    }
+
+    .strength-number {
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+
+    .strength-item h3 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .strength-item > p {
+        font-size: 14px;
+    }
+
+    /* お問い合わせ */
+
+    .topic {
+        padding-bottom: 45px;
+    }
+
+    .topic-container {
+        padding: 28px 20px;
+        border-radius: 16px;
+    }
+
+    .topic-text h2 {
+        font-size: 23px;
+    }
+
+    .topic-text p {
+        font-size: 14px;
+    }
+
+    .telephone {
+        font-size: 26px;
+    }
+
+    .e-mail {
+        font-size: 13px;
+    }
+
+    .line-link {
+        font-size: 15px;
+    }
+
+    /* 案内カード */
+
+    .guide {
+        padding-bottom: 50px;
+    }
+
+    .guide-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .guide-card {
+        grid-template-columns: 42% 58%;
+    }
+
+    .guide-img img {
+        height: 100%;
+        aspect-ratio: auto;
+    }
+
+    .guide-text {
+        padding: 18px 15px;
+    }
+
+    .guide-text h2 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .guide-text p {
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .guide-text .btn {
+        padding: 8px 15px;
+        font-size: 11px;
+        gap: 8px;
+    }
+
+    /* 事務所紹介 */
+
+    #office,
+    #works,
+    #company {
+        padding: 50px 0;
+    }
+
+    .office-container {
+        gap: 40px;
+    }
+
+    .item,
+    .item.reverse {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .item-img,
+    .item-text {
+        width: 100%;
+    }
+
+    .item-img {
+        border-radius: 12px;
+    }
+
+    .item-img img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .item-text {
+        padding: 0 5px;
+    }
+
+    .item-title {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .item-title::after {
+        margin-top: 10px;
+    }
+
+    .item-text p {
+        font-size: 14px;
+        line-height: 2.1;
+    }
+
+    /* 活動案内 */
+
+    .works-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .works-card {
+        border-radius: 12px;
+    }
+
+    .works-text {
+        padding: 22px;
+    }
+
+    .works-text h3 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .works-text p {
+        font-size: 14px;
+    }
+
+    /* 感染症対策 */
+
+    .covid {
+        padding: 45px 0;
+    }
+
+    .infection-container {
+        padding: 25px 20px;
+        gap: 20px;
+    }
+
+    .infection-title h2 {
+        font-size: 21px;
+    }
+
+    .covid-text ul {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    /* 採用情報 */
+
+    #recruit {
+        padding: 0 0 50px;
+    }
+
+    .recruit-container {
+        border-radius: 16px;
+    }
+
+    .recruit-text {
+        padding: 28px 25px;
+    }
+
+    .recruit-text h2 {
+        font-size: 29px;
+    }
+
+    .recruit-text > p {
+        font-size: 14px;
+    }
+
+    .recruit-condition {
+        padding: 12px 15px;
+    }
+
+    /* 会社概要 */
+
+    .company-info dl {
+        grid-template-columns: 95px minmax(0, 1fr);
+    }
+
+    .company-info dt,
+    .company-info dd {
+        font-size: 13px;
+        padding: 14px 5px;
+    }
+
+    .map {
+        height: 280px;
+    }
+
+    /* ブログ */
+
+    #blog {
+        padding: 45px 0;
+    }
+
+    .blog-container {
+        flex-direction: column-reverse;
+        gap: 20px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .blog-img {
+        width: 45%;
+        max-width: 160px;
+    }
+
+    .blog-text h2 {
+        font-size: 25px;
+    }
+
+    .blog-text p {
+        font-size: 14px;
+    }
+
+    /* フッター */
+
+    footer .wrapper {
+        padding: 40px 0 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-brand .logo {
+        margin-bottom: 15px;
+    }
+
+    .footer-message {
+        font-size: 15px;
+    }
+
+    .address {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 20px 0 0;
+    }
+
+    .address p {
+        font-size: 13px;
+    }
+
+    .footer-contact {
+        grid-column: auto;
+    }
+
+    .footer-contact-btn {
+        max-width: none;
+    }
+
+    .footer-nav {
+        gap: 12px 20px;
+        margin-top: 30px;
+        padding: 20px 0;
+    }
+
+    .footer-nav a {
+        font-size: 11px;
+    }
+
+    .copyright {
+        font-size: 10px;
+    }
+
+    /* 採用情報ページ */
+
+    .recruit-info-mv img {
+        height: 380px;
+    }
+
+    .recruit-title-main {
+        font-size: 38px;
+    }
+
+    .recruit-title-sub {
+        font-size: 15px;
+    }
+
+    .heading {
+        font-size: 24px;
+    }
+
+    .job dl {
+        grid-template-columns: 30% 70%;
+    }
+
+    .job dt {
+        font-size: 12px;
+    }
+
+    .job dd {
+        font-size: 13px;
+        padding: 15px;
+    }
+
+    /* お問い合わせページ */
+
+    .url {
+        padding: 150px 20px 30px;
+    }
+}
